@@ -148,6 +148,18 @@ def world(img, t):
     return P
 V4.world = world
 
+
+# the plant: the bike (two helmets) rides behind us in the driver's side mirror until it pulls out to overtake
+_sm3 = V3.side_mirror
+def side_mirror(img, t, rider=True):
+    _sm3(img, t, rider=False)
+    if V3.story_t(t) < PASS0 - 0.1:
+        d = ImageDraw.Draw(img); mx, my = 92, 905; bob = 2 * math.sin(t * 6)
+        B.mirror_rider(d, (mx - 4, my - 22 + bob), 0.85)
+        E(d, mx + 22, my - 30 + bob, 18, 18, fill=(70, 70, 80), outline=(20, 20, 24), width=3)   # the passenger's helmet behind
+        B.mirror_rider(d, (mx - 4, my - 22 + bob), 0.85)
+V3.side_mirror = side_mirror
+
 # ------------------------------------------------------------------ audio: v4's, with the bike pass-by at the overtake
 V4.TM0 = PASS0 - 0.2
 
