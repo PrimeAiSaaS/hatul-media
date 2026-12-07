@@ -822,7 +822,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161855_0167fe1a-7a5e-4f9b-89c7-d4aacc256a72.mp3",
    "file": "voice/ep54/line00.mp3",
    "dur_file": 2.59,
-   "sha256_16": "197d0e14f14d27b2"
+   "sha256_16": "197d0e14f14d27b2",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5401,
@@ -837,7 +839,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161856_aaee263d-49be-4762-9da0-5c1d1d0ffd6d.mp3",
    "file": "voice/ep54/line01.mp3",
    "dur_file": 3.32,
-   "sha256_16": "f81069a23554e376"
+   "sha256_16": "f81069a23554e376",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5402,
@@ -852,7 +856,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161857_8e4489c7-f07c-4c4d-a36f-72d864e1a89d.mp3",
    "file": "voice/ep54/line02.mp3",
    "dur_file": 1.72,
-   "sha256_16": "c36e0fac5309ba2e"
+   "sha256_16": "c36e0fac5309ba2e",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5403,
@@ -867,7 +873,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161855_dad48d54-be3a-4bc0-864f-5a536855cd3e.mp3",
    "file": "voice/ep54/line03.mp3",
    "dur_file": 1.96,
-   "sha256_16": "459f5a5699fc730c"
+   "sha256_16": "459f5a5699fc730c",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5404,
@@ -882,7 +890,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161856_17fbe7e8-67e0-4834-9d3a-39226e9f2374.mp3",
    "file": "voice/ep54/line04.mp3",
    "dur_file": 2.77,
-   "sha256_16": "3a1564529b4085c8"
+   "sha256_16": "3a1564529b4085c8",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5405,
@@ -897,7 +907,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161856_a6d2e459-b14f-4488-87a0-e8a3d0dbe153.mp3",
    "file": "voice/ep54/line05.mp3",
    "dur_file": 2.27,
-   "sha256_16": "0f60b36040db8f16"
+   "sha256_16": "0f60b36040db8f16",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5406,
@@ -912,7 +924,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161858_d338bc82-35dd-46f9-9ed5-92783a81d41a.mp3",
    "file": "voice/ep54/line06.mp3",
    "dur_file": 1.31,
-   "sha256_16": "c38af8585c066dce"
+   "sha256_16": "c38af8585c066dce",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5407,
@@ -927,7 +941,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161855_f2d8379e-2193-4a19-908b-af585cf31976.mp3",
    "file": "voice/ep54/line07.mp3",
    "dur_file": 1.23,
-   "sha256_16": "d82181b14ddf8c7a"
+   "sha256_16": "d82181b14ddf8c7a",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5500,
@@ -942,7 +958,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_9064b4bb-b098-48e5-af36-4a729a395ff4.mp3",
    "file": "voice/ep55/line00.mp3",
    "dur_file": 2.35,
-   "sha256_16": "a1cd39844b483c4d"
+   "sha256_16": "a1cd39844b483c4d",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5501,
@@ -957,7 +975,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_7ed612a8-bc1c-4a52-8fa9-1829741345b4.mp3",
    "file": "voice/ep55/line01.mp3",
    "dur_file": 2.93,
-   "sha256_16": "e69e8adbf0bbdffb"
+   "sha256_16": "e69e8adbf0bbdffb",
+   "pron_ok": false,
+   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
   },
   {
    "index": 5502,
@@ -972,7 +992,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_a0484ef9-ccda-4add-9626-568eb419b0d8.mp3",
    "file": "voice/ep55/line02.mp3",
    "dur_file": 1.57,
-   "sha256_16": "b674c912b3df351a"
+   "sha256_16": "b674c912b3df351a",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5503,
@@ -987,7 +1009,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_a5490aba-4ee9-4f4b-a3bf-5533b2870496.mp3",
    "file": "voice/ep55/line03.mp3",
    "dur_file": 2.35,
-   "sha256_16": "41b29c47be00187e"
+   "sha256_16": "41b29c47be00187e",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5504,
@@ -1002,7 +1026,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_4aea8b3a-645d-4770-9cc9-8210175dde9c.mp3",
    "file": "voice/ep55/line04.mp3",
    "dur_file": 2.27,
-   "sha256_16": "05c81e8823d3f02d"
+   "sha256_16": "05c81e8823d3f02d",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5505,
@@ -1017,7 +1043,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_ee05a4eb-a75b-47e0-bb36-657a45dfffaa.mp3",
    "file": "voice/ep55/line05.mp3",
    "dur_file": 2.85,
-   "sha256_16": "c11eef03976d24df"
+   "sha256_16": "c11eef03976d24df",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5506,
@@ -1032,7 +1060,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_cbe4396d-549b-4f22-b9a7-945f65b7388d.mp3",
    "file": "voice/ep55/line06.mp3",
    "dur_file": 1.41,
-   "sha256_16": "1b178c3d84de2ae4"
+   "sha256_16": "1b178c3d84de2ae4",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5507,
@@ -1047,7 +1077,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161921_20ded97d-4456-4a31-af0c-d9689e6a23e3.mp3",
    "file": "voice/ep55/line07.mp3",
    "dur_file": 1.31,
-   "sha256_16": "30673a9c5824e381"
+   "sha256_16": "30673a9c5824e381",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5600,
@@ -1062,7 +1094,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161949_f47beb33-d825-4aa1-8ba5-0321c01f0305.mp3",
    "file": "voice/ep56/line00.mp3",
    "dur_file": 3.47,
-   "sha256_16": "d322c46db14ecafa"
+   "sha256_16": "d322c46db14ecafa",
+   "pron_ok": false,
+   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
   },
   {
    "index": 5601,
@@ -1077,7 +1111,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161944_b693c617-064b-440b-a3d2-e5b51c864467.mp3",
    "file": "voice/ep56/line01.mp3",
    "dur_file": 2.85,
-   "sha256_16": "da71cd3b428c97da"
+   "sha256_16": "da71cd3b428c97da",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5602,
@@ -1092,7 +1128,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161944_bc65ad66-9e5f-4b78-9fbd-0c156d674621.mp3",
    "file": "voice/ep56/line02.mp3",
    "dur_file": 3.63,
-   "sha256_16": "5bad4e2a9a04a576"
+   "sha256_16": "5bad4e2a9a04a576",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5603,
@@ -1107,7 +1145,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161944_34720790-8639-436a-b189-43484b5558c3.mp3",
    "file": "voice/ep56/line03.mp3",
    "dur_file": 2.04,
-   "sha256_16": "3cfd50b261d81335"
+   "sha256_16": "3cfd50b261d81335",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5604,
@@ -1122,7 +1162,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161945_8ccdcf9e-fb6a-4e62-afce-bc348b741af8.mp3",
    "file": "voice/ep56/line04.mp3",
    "dur_file": 1.96,
-   "sha256_16": "443683f687026e70"
+   "sha256_16": "443683f687026e70",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5605,
@@ -1137,7 +1179,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161944_86a31252-014b-4c71-b6da-79b4638fe3de.mp3",
    "file": "voice/ep56/line05.mp3",
    "dur_file": 2.85,
-   "sha256_16": "4926704b40bdd184"
+   "sha256_16": "4926704b40bdd184",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5606,
@@ -1152,7 +1196,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161944_fe1a9b37-5b2e-4b04-91bb-8905f22c1fdb.mp3",
    "file": "voice/ep56/line06.mp3",
    "dur_file": 1.8,
-   "sha256_16": "8e917fff9e495f7b"
+   "sha256_16": "8e917fff9e495f7b",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5607,
@@ -1167,7 +1213,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161944_3923bc4d-8761-40da-9a02-d2d1dc8c4ffe.mp3",
    "file": "voice/ep56/line07.mp3",
    "dur_file": 1.41,
-   "sha256_16": "7c50bf28980e50ca"
+   "sha256_16": "7c50bf28980e50ca",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5700,
@@ -1182,7 +1230,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162010_5bc799ab-a926-475d-886f-e66bc89d1368.mp3",
    "file": "voice/ep57/line00.mp3",
    "dur_file": 2.04,
-   "sha256_16": "06b44894c47784e9"
+   "sha256_16": "06b44894c47784e9",
+   "pron_ok": false,
+   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
   },
   {
    "index": 5701,
@@ -1197,7 +1247,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162010_4add2020-9dd4-4756-a6b1-89f748a2d811.mp3",
    "file": "voice/ep57/line01.mp3",
    "dur_file": 3.87,
-   "sha256_16": "ab2a17946c234569"
+   "sha256_16": "ab2a17946c234569",
+   "pron_ok": false,
+   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
   },
   {
    "index": 5702,
@@ -1212,7 +1264,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162009_fdc60b1b-c04d-4ea2-94bd-3f2c7fce29d1.mp3",
    "file": "voice/ep57/line02.mp3",
    "dur_file": 0.99,
-   "sha256_16": "0013855dcf35d8aa"
+   "sha256_16": "0013855dcf35d8aa",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5703,
@@ -1227,7 +1281,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162010_c6a9bbf3-424c-43e0-a995-612df4a33243.mp3",
    "file": "voice/ep57/line03.mp3",
    "dur_file": 2.51,
-   "sha256_16": "f13bc038ae024a7e"
+   "sha256_16": "f13bc038ae024a7e",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5704,
@@ -1242,7 +1298,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162010_25a62f6c-3fa2-43b7-b227-5af686d3c159.mp3",
    "file": "voice/ep57/line04.mp3",
    "dur_file": 1.96,
-   "sha256_16": "4e3e3c366b09302e"
+   "sha256_16": "4e3e3c366b09302e",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5705,
@@ -1257,7 +1315,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162009_5ce91082-3105-4d40-aec8-a2de5662af87.mp3",
    "file": "voice/ep57/line05.mp3",
    "dur_file": 2.35,
-   "sha256_16": "2891990dbc495846"
+   "sha256_16": "2891990dbc495846",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5706,
@@ -1272,7 +1332,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162013_78420aed-68a1-48c4-a623-5a12a28bfe67.mp3",
    "file": "voice/ep57/line06.mp3",
    "dur_file": 1.65,
-   "sha256_16": "4bc4ed921cde5454"
+   "sha256_16": "4bc4ed921cde5454",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5707,
@@ -1287,7 +1349,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162009_591e0055-2551-44a5-9fa2-37a39e15143b.mp3",
    "file": "voice/ep57/line07.mp3",
    "dur_file": 1.41,
-   "sha256_16": "8d09bbdab90861ae"
+   "sha256_16": "8d09bbdab90861ae",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5708,
@@ -1302,7 +1366,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162040_4006055a-1287-487b-8841-84e4c7f7b622.mp3",
    "file": "voice/ep57/line08.mp3",
    "dur_file": 1.15,
-   "sha256_16": "30b3ab2c45ff26fe"
+   "sha256_16": "30b3ab2c45ff26fe",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5800,
@@ -1317,7 +1383,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164400_f6947424-045b-438f-87fe-327a33570628.mp3",
    "file": "voice/ep58/line00.mp3",
    "dur_file": 3.16,
-   "sha256_16": "1cf89832f5718145"
+   "sha256_16": "1cf89832f5718145",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5801,
@@ -1332,7 +1400,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164402_cd8052be-54b5-4b55-9ee3-f47767826f89.mp3",
    "file": "voice/ep58/line01.mp3",
    "dur_file": 3.55,
-   "sha256_16": "cc44fba51babdfb1"
+   "sha256_16": "cc44fba51babdfb1",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5802,
@@ -1347,7 +1417,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164400_67f1f044-2e3d-4f9b-9f73-db41a34c5ee2.mp3",
    "file": "voice/ep58/line02.mp3",
    "dur_file": 1.65,
-   "sha256_16": "5aac2810b15fe657"
+   "sha256_16": "5aac2810b15fe657",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5803,
@@ -1362,7 +1434,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164400_0526d27b-6e3f-4ffc-b3ea-7d74a05a68e5.mp3",
    "file": "voice/ep58/line03.mp3",
    "dur_file": 2.04,
-   "sha256_16": "12fc09ec50c4d1d6"
+   "sha256_16": "12fc09ec50c4d1d6",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5804,
@@ -1377,7 +1451,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164401_f5654e24-8653-49ef-aa71-2f032d812e50.mp3",
    "file": "voice/ep58/line04.mp3",
    "dur_file": 1.41,
-   "sha256_16": "568e87ee9ae25cc0"
+   "sha256_16": "568e87ee9ae25cc0",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5805,
@@ -1392,7 +1468,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164401_69546221-d3ad-4e6e-a158-bd96b9f4122b.mp3",
    "file": "voice/ep58/line05.mp3",
    "dur_file": 1.57,
-   "sha256_16": "21e09fc7a3edc7e1"
+   "sha256_16": "21e09fc7a3edc7e1",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5806,
@@ -1407,7 +1485,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164403_01f73b5e-375c-44d9-bd46-ed2365514a68.mp3",
    "file": "voice/ep58/line06.mp3",
    "dur_file": 3.55,
-   "sha256_16": "72b78203dd5da044"
+   "sha256_16": "72b78203dd5da044",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5807,
@@ -1422,7 +1502,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164359_3ba22525-d575-45a7-b9ad-775fae62147d.mp3",
    "file": "voice/ep58/line07.mp3",
    "dur_file": 1.07,
-   "sha256_16": "86fc5b18487898c0"
+   "sha256_16": "86fc5b18487898c0",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5900,
@@ -1437,7 +1519,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162101_98b181ee-2602-45f8-9e58-3a56174adba5.mp3",
    "file": "voice/ep59/line00.mp3",
    "dur_file": 2.51,
-   "sha256_16": "598756b3ad34b39e"
+   "sha256_16": "598756b3ad34b39e",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5901,
@@ -1452,7 +1536,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162100_f80a57eb-751a-4cdb-b5ba-8338b5340fb0.mp3",
    "file": "voice/ep59/line01.mp3",
    "dur_file": 2.59,
-   "sha256_16": "fae6049a35155ae4"
+   "sha256_16": "fae6049a35155ae4",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5902,
@@ -1467,7 +1553,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162101_6ffd2dc1-cae6-46d8-8035-3f3c4235a9ea.mp3",
    "file": "voice/ep59/line02.mp3",
    "dur_file": 1.72,
-   "sha256_16": "e3dde1552fea7c64"
+   "sha256_16": "e3dde1552fea7c64",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5903,
@@ -1482,7 +1570,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162101_28395d84-b048-48d5-a5a7-dc84d52d5f57.mp3",
    "file": "voice/ep59/line03.mp3",
    "dur_file": 1.96,
-   "sha256_16": "a4617beed9ea2c02"
+   "sha256_16": "a4617beed9ea2c02",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5904,
@@ -1497,7 +1587,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162101_3f2e164b-44ff-48a0-8f59-f37214f782c5.mp3",
    "file": "voice/ep59/line04.mp3",
    "dur_file": 2.93,
-   "sha256_16": "70e59a5972a4f170"
+   "sha256_16": "70e59a5972a4f170",
+   "pron_ok": false,
+   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
   },
   {
    "index": 5905,
@@ -1512,7 +1604,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162100_3039e0da-4dd3-4511-8d34-58e5c2757065.mp3",
    "file": "voice/ep59/line05.mp3",
    "dur_file": 2.77,
-   "sha256_16": "a4d6ff5f910c3343"
+   "sha256_16": "a4d6ff5f910c3343",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5906,
@@ -1527,7 +1621,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162101_b7a5c434-bac3-4d56-80b6-e6a23b22a0b7.mp3",
    "file": "voice/ep59/line06.mp3",
    "dur_file": 1.57,
-   "sha256_16": "f6ee9a41bbed75a1"
+   "sha256_16": "f6ee9a41bbed75a1",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 5907,
@@ -1542,7 +1638,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162129_d26ebf86-c062-4909-9309-23589411c546.mp3",
    "file": "voice/ep59/line07.mp3",
    "dur_file": 2.43,
-   "sha256_16": "6ac27ba20715570d"
+   "sha256_16": "6ac27ba20715570d",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6000,
@@ -1557,7 +1655,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164401_c67858db-a2f9-4f3b-80de-33d7b0ff216d.mp3",
    "file": "voice/ep60/line00.mp3",
    "dur_file": 2.43,
-   "sha256_16": "d684b20d60f3c118"
+   "sha256_16": "d684b20d60f3c118",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6001,
@@ -1572,7 +1672,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164359_22c015b7-b322-4f0b-b6ff-333941882ea4.mp3",
    "file": "voice/ep60/line01.mp3",
    "dur_file": 4.05,
-   "sha256_16": "2a7aab794fcbf449"
+   "sha256_16": "2a7aab794fcbf449",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6002,
@@ -1587,7 +1689,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_b5cdbaa3-b540-4c3f-ac46-4c8691bc6eb5.mp3",
    "file": "voice/ep60/line02.mp3",
    "dur_file": 2.43,
-   "sha256_16": "d441cdd8278315be"
+   "sha256_16": "d441cdd8278315be",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6003,
@@ -1602,7 +1706,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164408_3008f0f7-53df-4517-b9c9-2afcb4e27ea8.mp3",
    "file": "voice/ep60/line03.mp3",
    "dur_file": 2.19,
-   "sha256_16": "fff1d64fc4c13c21"
+   "sha256_16": "fff1d64fc4c13c21",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6004,
@@ -1617,7 +1723,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_b0a86cb5-f66f-4224-8cb6-2bb99f58f831.mp3",
    "file": "voice/ep60/line04.mp3",
    "dur_file": 1.57,
-   "sha256_16": "9537f2a246b43f54"
+   "sha256_16": "9537f2a246b43f54",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6005,
@@ -1632,7 +1740,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_da10a26d-3fb3-43da-b279-a2c2b832d925.mp3",
    "file": "voice/ep60/line05.mp3",
    "dur_file": 2.04,
-   "sha256_16": "24e2b52aeb7dca27"
+   "sha256_16": "24e2b52aeb7dca27",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6006,
@@ -1647,7 +1757,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_9d4bdb07-f04c-4920-a444-481f2a3c52ec.mp3",
    "file": "voice/ep60/line06.mp3",
    "dur_file": 1.72,
-   "sha256_16": "ed7237332750b69e"
+   "sha256_16": "ed7237332750b69e",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6007,
@@ -1662,7 +1774,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164408_2b3847e4-72b9-4f48-82dd-d1d22ca406fc.mp3",
    "file": "voice/ep60/line07.mp3",
    "dur_file": 1.96,
-   "sha256_16": "d1fbb1853487d07c"
+   "sha256_16": "d1fbb1853487d07c",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6100,
@@ -1677,7 +1791,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162150_319099e5-0d52-4c71-8cd4-ee752ee8de0a.mp3",
    "file": "voice/ep61/line00.mp3",
    "dur_file": 3.24,
-   "sha256_16": "0d3ce1365565da7a"
+   "sha256_16": "0d3ce1365565da7a",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6101,
@@ -1692,7 +1808,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162152_d97376a1-1e9a-4c69-9218-39dfe463c615.mp3",
    "file": "voice/ep61/line01.mp3",
    "dur_file": 2.51,
-   "sha256_16": "f7c7d472766c3f0b"
+   "sha256_16": "f7c7d472766c3f0b",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6102,
@@ -1707,7 +1825,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162150_ed42ace8-7c5c-4f5c-b251-418685ffe7e0.mp3",
    "file": "voice/ep61/line02.mp3",
    "dur_file": 2.59,
-   "sha256_16": "d6af22cca7dfc64f"
+   "sha256_16": "d6af22cca7dfc64f",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6103,
@@ -1722,7 +1842,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162151_96e9710a-5e67-4848-8233-117036ac067d.mp3",
    "file": "voice/ep61/line03.mp3",
    "dur_file": 1.96,
-   "sha256_16": "7736ab3837085418"
+   "sha256_16": "7736ab3837085418",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6104,
@@ -1737,7 +1859,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162150_1b8a3893-e5dc-420f-90fe-f2412a979584.mp3",
    "file": "voice/ep61/line04.mp3",
    "dur_file": 1.57,
-   "sha256_16": "3639b66dd431ae6a"
+   "sha256_16": "3639b66dd431ae6a",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6105,
@@ -1752,7 +1876,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162151_d816bd8b-8455-416d-88ab-587e5965c534.mp3",
    "file": "voice/ep61/line05.mp3",
    "dur_file": 2.27,
-   "sha256_16": "8bb0876f6fb6fe32"
+   "sha256_16": "8bb0876f6fb6fe32",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6106,
@@ -1767,7 +1893,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162149_e5ba4d1f-d5db-4608-a8de-6ae0e27d1168.mp3",
    "file": "voice/ep61/line06.mp3",
    "dur_file": 2.69,
-   "sha256_16": "db1cd6f8ca107298"
+   "sha256_16": "db1cd6f8ca107298",
+   "pron_ok": true,
+   "pron_take": "old"
   },
   {
    "index": 6107,
@@ -1782,7 +1910,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162203_3bef2550-0843-4af9-9998-1c9ea4dc26a8.mp3",
    "file": "voice/ep61/line07.mp3",
    "dur_file": 1.41,
-   "sha256_16": "2e75e60489a37229"
+   "sha256_16": "2e75e60489a37229",
+   "pron_ok": true,
+   "pron_take": "old"
   }
  ],
  "review_takes": [
