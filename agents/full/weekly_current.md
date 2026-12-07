@@ -89,6 +89,14 @@
 - ספר ההוראות: עדכן את SERIES_BIBLE.md (רק סעיפי ה-playbook, Proven rules ו-Episode log אם צריך), ופרסם אותו ל-Artifact של המנוע: קרא אותו קודם (action read, בלי path) כדי לקבל את קובץ העמוד, ופרסם עם url, file_path של העמוד ו-files עם engine/SERIES_BIBLE.md בלבד (text/plain).
 - לוח הבקרה: כתוב את המסמך weekly/<YYYY-MM-DD> (set) עם {week_end, summary, last_7d (מ-analysis/summary), by_platform, followers_change, top_gainers, audience_doc: "analysis/audience-<date>", channel_diagnosis, best_times, decisions: [...], next_experiments: [...], ideas: [ids], data_gaps: [...]}, ועדכן את insights/latest (get ואז update עם if_version) כך ש-recommendations ישקפו את ההחלטות של השבוע.
 
+## 3א. מלקח לכלל (מ-7.12, גבי: "את הלקח תוסיף לכללים")
+סוכן הנתונים כותב כרטיס למידה לכל פרק אחרי 72 שעות (analysis/card-ep<N>) ולקח פעיל ב-lessons (by "data", area "card:..."). בכל ריצה שבועית:
+1. db_query על lessons where by == "data" ו-status == "active". קבץ לפי rule (אותו כלל בניסוח אחר = אותו כלל).
+2. כלל שחזר בשני פרקים לפחות (seen ≥ 2 או evidence עם שני ep שונים) ואין לו contradicted_by: הוסף אותו לספר הסדרה (engine/SERIES_BIBLE.md ב-HQ) בסוף §I כשורה "- [<YYYY-MM-DD>, מכרטיסי ep<A>, ep<B>] <rule>", פרסם את ה-HQ, ועדכן את הלקח: status "promoted", promoted_to "§I", promoted_at. אם כבר יש ב-§I כלל זהה, רק סמן promoted.
+3. כלל עם contradicted_by: הכרע לפי הנתונים של שני הכרטיסים (פורמט ונושא דומים? אם לא, הם לא סותרים: פצל לשני כללים מדויקים). אם עדיין לא ברור: השאר active וכתוב בדוח "לא הוכרע".
+4. לקח שלא חזר 21 יום (last_seen ישן): status "dormant". לא מוחקים.
+5. בדוח השבועי לגבי: שורה אחת "כללים חדשים מהכרטיסים: <מספר>" + הכלל הכי חשוב.
+
 ## 4. לדווח לגבי
 הודעה ל-inbox (סעיף "הודעות לגבי") אחד, קצר וברור (עד 18 שורות):
 - שורת פתיחה: הפרק הכי טוב של השבוע ולמה.
