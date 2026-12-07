@@ -14,7 +14,7 @@
    9104
   ]
  },
- "pron": "pending: every line goes to the 'בדיקת הגייה' page; no line counts as checked until Gabi marks it",
+ "pron": "7.12 17:49: גבי סימן. 41 שורות old (applied), 3 סומנו (4902, 5207, 5300) וקיבלו 3 גרסאות כל אחת (סבב 2, 10 עבודות, אחת נפסלה כי שינתה טקסט). ממתין לבחירה.",
  "hebrew_check": "engine/VOICE_PROFILES_check_49-53.json (6 style flags, lines kept as written in the bible)",
  "lines": [
   {
@@ -30,7 +30,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_b82a5451-ca91-45f3-bb6d-a091dd3c4abe.mp3",
    "file": "voice/ep49/line00.mp3",
    "dur_file": 2.77,
-   "sha256_16": "f6c455d58f2a7522"
+   "sha256_16": "f6c455d58f2a7522",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4901,
@@ -45,7 +48,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_5bdfb066-ba71-40cc-90ae-1d70f1d07299.mp3",
    "file": "voice/ep49/line01.mp3",
    "dur_file": 2.93,
-   "sha256_16": "b42bed1159ba96d7"
+   "sha256_16": "b42bed1159ba96d7",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4902,
@@ -60,7 +66,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_d5a56986-78c2-4fb0-9271-53f1332711f2.mp3",
    "file": "voice/ep49/line02.mp3",
    "dur_file": 2.43,
-   "sha256_16": "e51e41f823b5020c"
+   "sha256_16": "e51e41f823b5020c",
+   "pron_ok": false,
+   "pron_note": "גבי 7.12: סומן, סבב 2 בדף ההגייה"
   },
   {
    "index": 4903,
@@ -75,7 +83,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111932_ad081524-fbec-4a21-a343-d9b238a8a5bf.mp3",
    "file": "voice/ep49/line03.mp3",
    "dur_file": 3.0,
-   "sha256_16": "93e3ec89b4f6b474"
+   "sha256_16": "93e3ec89b4f6b474",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4904,
@@ -90,7 +101,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_2bb0d626-3a8e-4dc1-b366-51c7949ec4d8.mp3",
    "file": "voice/ep49/line04.mp3",
    "dur_file": 2.35,
-   "sha256_16": "366b873b1fe57cd7"
+   "sha256_16": "366b873b1fe57cd7",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4905,
@@ -105,7 +119,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_9e488b6a-c492-4f94-9c6a-3dfb0ddb331a.mp3",
    "file": "voice/ep49/line05.mp3",
    "dur_file": 2.04,
-   "sha256_16": "b80531a427db30d2"
+   "sha256_16": "b80531a427db30d2",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4906,
@@ -120,7 +137,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_1b55a843-00b7-4fcf-a256-e5b1cbd9b56c.mp3",
    "file": "voice/ep49/line06.mp3",
    "dur_file": 2.27,
-   "sha256_16": "baeec57704efb446"
+   "sha256_16": "baeec57704efb446",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4907,
@@ -135,7 +155,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_f400a1d9-aa9f-4239-b61b-7d6ff54aa257.mp3",
    "file": "voice/ep49/line07.mp3",
    "dur_file": 2.85,
-   "sha256_16": "b982f2c577abb26e"
+   "sha256_16": "b982f2c577abb26e",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4908,
@@ -150,7 +173,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_f6142125-a57e-4bd7-8011-adddfc392121.mp3",
    "file": "voice/ep49/line08.mp3",
    "dur_file": 2.35,
-   "sha256_16": "d06f97c47bc62d7a"
+   "sha256_16": "d06f97c47bc62d7a",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 4909,
@@ -165,7 +191,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_584b5b34-e2af-44f5-91b5-c34e18974709.mp3",
    "file": "voice/ep49/line09.mp3",
    "dur_file": 1.23,
-   "sha256_16": "8adbfdd49986541f"
+   "sha256_16": "8adbfdd49986541f",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5000,
@@ -180,7 +209,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_c574485c-e73a-4bef-a936-2f35bd128d1f.mp3",
    "file": "voice/ep50/line00.mp3",
    "dur_file": 2.19,
-   "sha256_16": "742f3c567516b168"
+   "sha256_16": "742f3c567516b168",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5001,
@@ -195,7 +227,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111907_fdf40fb4-13df-483e-b523-997f7127d1fa.mp3",
    "file": "voice/ep50/line01.mp3",
    "dur_file": 3.71,
-   "sha256_16": "ca53e3f6c64c881c"
+   "sha256_16": "ca53e3f6c64c881c",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5002,
@@ -210,7 +245,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111932_e065f0e5-29c0-42fb-899d-8c87fbb20969.mp3",
    "file": "voice/ep50/line02.mp3",
    "dur_file": 2.51,
-   "sha256_16": "b46b739bbfc751b1"
+   "sha256_16": "b46b739bbfc751b1",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5003,
@@ -225,7 +263,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111938_dea1a4e6-382e-4369-8224-461756c6175d.mp3",
    "file": "voice/ep50/line03.mp3",
    "dur_file": 2.27,
-   "sha256_16": "cf20de9a3a3aaab2"
+   "sha256_16": "cf20de9a3a3aaab2",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5004,
@@ -240,7 +281,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111933_16467aa6-2d5f-407f-8917-fe17a77efe24.mp3",
    "file": "voice/ep50/line04.mp3",
    "dur_file": 2.35,
-   "sha256_16": "992511e97ed3c965"
+   "sha256_16": "992511e97ed3c965",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5005,
@@ -255,7 +299,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111932_5d2278a9-1f32-47a5-9d8b-76ebb10beaca.mp3",
    "file": "voice/ep50/line05.mp3",
    "dur_file": 2.27,
-   "sha256_16": "184e159729100d37"
+   "sha256_16": "184e159729100d37",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5006,
@@ -270,7 +317,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111932_8675f501-dc61-43d5-8b88-6a09ae76f6b4.mp3",
    "file": "voice/ep50/line06.mp3",
    "dur_file": 3.08,
-   "sha256_16": "d273a80c55595da9"
+   "sha256_16": "d273a80c55595da9",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5007,
@@ -285,7 +335,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111933_da5e6da5-82b9-4bf2-be36-857a8f0fabd6.mp3",
    "file": "voice/ep50/line07.mp3",
    "dur_file": 1.72,
-   "sha256_16": "a6b58309d28018b3"
+   "sha256_16": "a6b58309d28018b3",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5100,
@@ -300,7 +353,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111932_1dada8b4-6c6f-4a97-a725-7fa37f0df293.mp3",
    "file": "voice/ep51/line00.mp3",
    "dur_file": 3.08,
-   "sha256_16": "bff309af92f73154"
+   "sha256_16": "bff309af92f73154",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5101,
@@ -315,7 +371,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111956_c3d0b741-1ed7-4585-a38c-38e33a85f2d7.mp3",
    "file": "voice/ep51/line01.mp3",
    "dur_file": 3.32,
-   "sha256_16": "72336a8171ee8313"
+   "sha256_16": "72336a8171ee8313",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5102,
@@ -330,7 +389,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111958_be83ca2f-b03a-4168-94c9-a62380c07b11.mp3",
    "file": "voice/ep51/line02.mp3",
    "dur_file": 2.93,
-   "sha256_16": "c823db3ee9dc4317"
+   "sha256_16": "c823db3ee9dc4317",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5103,
@@ -345,7 +407,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111956_3f5c2b6b-e7a0-464c-9690-829914cc94d9.mp3",
    "file": "voice/ep51/line03.mp3",
    "dur_file": 2.93,
-   "sha256_16": "7d9be5233d36ce25"
+   "sha256_16": "7d9be5233d36ce25",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5104,
@@ -360,7 +425,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111956_5e229db5-2639-492f-aa23-f16e71c129b3.mp3",
    "file": "voice/ep51/line04.mp3",
    "dur_file": 2.77,
-   "sha256_16": "e42bbc9e25ea3fc6"
+   "sha256_16": "e42bbc9e25ea3fc6",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5105,
@@ -375,7 +443,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111957_19e952bc-3f0d-4cda-8904-cfec973bb4b4.mp3",
    "file": "voice/ep51/line05.mp3",
    "dur_file": 1.96,
-   "sha256_16": "895bb6160d38282e"
+   "sha256_16": "895bb6160d38282e",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5106,
@@ -390,7 +461,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111957_b054c505-ac4c-44fb-a0b5-76990958f810.mp3",
    "file": "voice/ep51/line06.mp3",
    "dur_file": 1.72,
-   "sha256_16": "8c0e4a33e42ac9de"
+   "sha256_16": "8c0e4a33e42ac9de",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5107,
@@ -405,7 +479,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111958_dc086f8e-51c4-468d-8c1d-d596f8b98ba2.mp3",
    "file": "voice/ep51/line07.mp3",
    "dur_file": 1.23,
-   "sha256_16": "57ce1a350a86829e"
+   "sha256_16": "57ce1a350a86829e",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5200,
@@ -420,7 +497,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111957_3074bcb1-3b4b-462a-a524-4498a4e35c10.mp3",
    "file": "voice/ep52/line00.mp3",
    "dur_file": 2.77,
-   "sha256_16": "d3bc3367aa68cdf4"
+   "sha256_16": "d3bc3367aa68cdf4",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5201,
@@ -435,7 +515,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_92763dbc-8e4e-4526-8b6a-78fa3daeb316.mp3",
    "file": "voice/ep52/line01.mp3",
    "dur_file": 2.93,
-   "sha256_16": "8bd06077e2c49b8b"
+   "sha256_16": "8bd06077e2c49b8b",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5202,
@@ -450,7 +533,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_43d68cd9-5c77-459e-846a-8e31a0c1b330.mp3",
    "file": "voice/ep52/line02.mp3",
    "dur_file": 3.63,
-   "sha256_16": "0d24460ce77766c2"
+   "sha256_16": "0d24460ce77766c2",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5203,
@@ -465,7 +551,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112020_4886327f-d3fd-4c94-b320-3a12f4291aef.mp3",
    "file": "voice/ep52/line03.mp3",
    "dur_file": 2.59,
-   "sha256_16": "82a35d7479d789b1"
+   "sha256_16": "82a35d7479d789b1",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5204,
@@ -480,7 +569,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_73b58a0c-e234-4edc-90d6-f6b5bb527863.mp3",
    "file": "voice/ep52/line04.mp3",
    "dur_file": 1.96,
-   "sha256_16": "db26e99a10186c01"
+   "sha256_16": "db26e99a10186c01",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5205,
@@ -495,7 +587,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_6522a6e0-75f4-4254-aa70-bce7a1b5fcfd.mp3",
    "file": "voice/ep52/line05.mp3",
    "dur_file": 2.04,
-   "sha256_16": "f5e711285463e310"
+   "sha256_16": "f5e711285463e310",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5206,
@@ -510,7 +605,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_847b6ec5-3d6c-4fde-af5e-a004b1dcd459.mp3",
    "file": "voice/ep52/line06.mp3",
    "dur_file": 2.12,
-   "sha256_16": "dcf41cfc988e6f3b"
+   "sha256_16": "dcf41cfc988e6f3b",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5207,
@@ -525,7 +623,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_750203c6-297e-4f0f-acd3-19f6712d7568.mp3",
    "file": "voice/ep52/line07.mp3",
    "dur_file": 2.04,
-   "sha256_16": "60bcacd97be19c2f"
+   "sha256_16": "60bcacd97be19c2f",
+   "pron_ok": false,
+   "pron_note": "גבי 7.12: סומן, סבב 2 בדף ההגייה"
   },
   {
    "index": 5300,
@@ -540,7 +640,9 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_7aca51c1-9afc-4fee-9f4f-ac41d8641d9d.mp3",
    "file": "voice/ep53/line00.mp3",
    "dur_file": 1.8,
-   "sha256_16": "383f6daea31ebc4e"
+   "sha256_16": "383f6daea31ebc4e",
+   "pron_ok": false,
+   "pron_note": "גבי 7.12: סומן, סבב 2 בדף ההגייה"
   },
   {
    "index": 5301,
@@ -555,7 +657,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112038_4aacba57-4f3f-4d56-8802-77406c1aefc1.mp3",
    "file": "voice/ep53/line01.mp3",
    "dur_file": 4.44,
-   "sha256_16": "ecf107745afb7448"
+   "sha256_16": "ecf107745afb7448",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5302,
@@ -570,7 +675,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112038_34ecaaf5-10ee-46b6-a57c-0dd0f83d4290.mp3",
    "file": "voice/ep53/line02.mp3",
    "dur_file": 0.68,
-   "sha256_16": "786693951576728b"
+   "sha256_16": "786693951576728b",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5303,
@@ -585,7 +693,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112038_bb64df17-cc4a-471a-a2d9-9f9de3c0c833.mp3",
    "file": "voice/ep53/line03.mp3",
    "dur_file": 3.16,
-   "sha256_16": "7d5951aa93a13062"
+   "sha256_16": "7d5951aa93a13062",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5304,
@@ -600,7 +711,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112038_f51eff2a-9084-4393-bae4-751bdb8d5a5b.mp3",
    "file": "voice/ep53/line04.mp3",
    "dur_file": 2.35,
-   "sha256_16": "199b5a8b12ddf343"
+   "sha256_16": "199b5a8b12ddf343",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5305,
@@ -615,7 +729,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112037_d6d669e1-b249-42a3-99a0-bd18c7f0f70b.mp3",
    "file": "voice/ep53/line05.mp3",
    "dur_file": 1.23,
-   "sha256_16": "b54ac4d491a3a22f"
+   "sha256_16": "b54ac4d491a3a22f",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5306,
@@ -630,7 +747,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112038_ced83bb1-d27f-415c-8cc4-4decff0d9b92.mp3",
    "file": "voice/ep53/line06.mp3",
    "dur_file": 2.04,
-   "sha256_16": "0ae420b8cf5d2df3"
+   "sha256_16": "0ae420b8cf5d2df3",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5307,
@@ -645,7 +765,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112037_743d1c0a-3fe9-4192-8898-82a85199dc04.mp3",
    "file": "voice/ep53/line07.mp3",
    "dur_file": 1.96,
-   "sha256_16": "331fe57ecac78aa6"
+   "sha256_16": "331fe57ecac78aa6",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5308,
@@ -660,7 +783,10 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112039_c7e2ecb5-c21f-4e18-b6c9-f6dc7e0fe8aa.mp3",
    "file": "voice/ep53/line08.mp3",
    "dur_file": 1.88,
-   "sha256_16": "a13a29407440d66d"
+   "sha256_16": "a13a29407440d66d",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
   },
   {
    "index": 5309,
@@ -675,7 +801,84 @@
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112051_851ca766-3aba-4757-b19e-5df2cf6869e0.mp3",
    "file": "voice/ep53/line09.mp3",
    "dur_file": 0.99,
-   "sha256_16": "2dbe2348b1f06d15"
+   "sha256_16": "2dbe2348b1f06d15",
+   "pron_ok": true,
+   "pron_take": "old",
+   "pron_note": "גבי 7.12"
+  }
+ ],
+ "review_takes": [
+  {
+   "index": 4902,
+   "take": "a",
+   "tts_text": "סגרתי הכול. המונֶה לא זז.",
+   "job_id": "0df8ffa2-4fc7-4f2e-8a20-252107ba177d",
+   "file": "voice/review/20261207/4902_a.mp3",
+   "sha256_16": "74c6cead20633f24"
+  },
+  {
+   "index": 4902,
+   "take": "b",
+   "tts_text": "סגרתי הכול. הַמּוֹנֶה לא זז.",
+   "job_id": "bdc3fe68-f96c-42d3-8460-688e05365fa8",
+   "file": "voice/review/20261207/4902_b.mp3",
+   "sha256_16": "f89a35c54156f3f1"
+  },
+  {
+   "index": 4902,
+   "take": "c",
+   "tts_text": "סָגַרְתִּי הַכֹּל. הַמּוֹנֶה לֹא זָז.",
+   "job_id": "cf115f69-467b-422a-a390-5f9f60043d17",
+   "file": "voice/review/20261207/4902_c.mp3",
+   "sha256_16": "5050e4be7bd66596"
+  },
+  {
+   "index": 5207,
+   "take": "a",
+   "tts_text": "מָה... הָיָה פַּקָּח?",
+   "job_id": "8ac074d6-afef-40bd-a304-310ccac300e8",
+   "file": "voice/review/20261207/5207_a.mp3",
+   "sha256_16": "869eed63c599829f"
+  },
+  {
+   "index": 5207,
+   "take": "b",
+   "tts_text": "מה... היה פאקח?",
+   "job_id": "c11e57fd-aa55-46d5-a7d2-0e6a8a6393cd",
+   "file": "voice/review/20261207/5207_b.mp3",
+   "sha256_16": "8dc59099b4ec9c19"
+  },
+  {
+   "index": 5207,
+   "take": "c",
+   "tts_text": "מה... היה פָּקָח?",
+   "job_id": "cb0ab8bb-9dd4-4153-b246-6f52a14f7912",
+   "file": "voice/review/20261207/5207_c.mp3",
+   "sha256_16": "82b3afcfe91665b3"
+  },
+  {
+   "index": 5300,
+   "take": "a",
+   "tts_text": "מָקוֹם אחד! אני הבא!",
+   "job_id": "d70333f1-6eb6-4617-9082-f479ff18bff6",
+   "file": "voice/review/20261207/5300_a.mp3",
+   "sha256_16": "682a315708143cba"
+  },
+  {
+   "index": 5300,
+   "take": "b",
+   "tts_text": "מָקוֹם אֶחָד! אֲנִי הַבָּא!",
+   "job_id": "8939662b-289f-47dd-8ece-bb55e8a6f208",
+   "file": "voice/review/20261207/5300_b.mp3",
+   "sha256_16": "06be6389eae0a9cc"
+  },
+  {
+   "index": 5300,
+   "take": "c",
+   "tts_text": "מאקום אחד! אני הבא!",
+   "job_id": "e1752e3e-bad4-4877-bc72-59482d541336",
+   "file": "voice/review/20261207/5300_c.mp3",
+   "sha256_16": "2790845eac161f07"
   }
  ]
 }
