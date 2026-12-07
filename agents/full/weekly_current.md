@@ -92,7 +92,7 @@
 ## 3א. מלקח לכלל (מ-7.12, גבי: "את הלקח תוסיף לכללים")
 סוכן הנתונים כותב כרטיס למידה לכל פרק אחרי 72 שעות (analysis/card-ep<N>) ולקח פעיל ב-lessons (by "data", area "card:..."). בכל ריצה שבועית:
 1. db_query על lessons where by == "data" ו-status == "active". קבץ לפי rule (אותו כלל בניסוח אחר = אותו כלל).
-2. כלל שחזר בשני פרקים לפחות (seen ≥ 2 או evidence עם שני ep שונים) ואין לו contradicted_by: הוסף אותו לספר הסדרה (engine/SERIES_BIBLE.md ב-HQ) בסוף §I כשורה "- [<YYYY-MM-DD>, מכרטיסי ep<A>, ep<B>] <rule>", פרסם את ה-HQ, ועדכן את הלקח: status "promoted", promoted_to "§I", promoted_at. אם כבר יש ב-§I כלל זהה, רק סמן promoted.
+2. כלל שחזר בשני פרקים לפחות (seen ≥ 2 או evidence עם שני ep שונים) ואין לו contradicted_by: הוסף אותו לספר הסדרה (engine/SERIES_BIBLE.md ב-HQ) בסוף §I כשורה "- [<YYYY-MM-DD>, מכרטיסי ep<A>, ep<B>] <rule>", פרסם את ה-HQ, ועדכן את הלקח: status "promoted", promoted_to "§I", promoted_at. אם כבר יש ב-§I כלל זהה, רק סמן promoted. ובחדר הבקרה המשותף (slug 7ba564fc-e6ac-4bcb-b94a-81a86d6271b3): rules/cat-<...> של אותו כלל → status "proven" (merge עם ifVersion).
 3. כלל עם contradicted_by: הכרע לפי הנתונים של שני הכרטיסים (פורמט ונושא דומים? אם לא, הם לא סותרים: פצל לשני כללים מדויקים). אם עדיין לא ברור: השאר active וכתוב בדוח "לא הוכרע".
 4. לקח שלא חזר 21 יום (last_seen ישן): status "dormant". לא מוחקים.
 5. בדוח השבועי לגבי: שורה אחת "כללים חדשים מהכרטיסים: <מספר>" + הכלל הכי חשוב.
