@@ -1,18 +1,18 @@
 {
  "name": "מילון הגייה · עברית ל-TTS",
- "built_at": "2026-12-07T17:56+02:00",
+ "built_at": "2026-12-07T17:59+02:00",
  "built_by": "tools/build_pron_dictionary.py",
  "engine": "Higgsfield text2speech_v2 (ElevenLabs). קולות: Benji = הג'ינג'י, Knox = שוקו, Delia = שרית.",
  "use": "לכל פרסום עם קול עברי (חתול בהמתנה, פייר קארדן, לקוחות): לפני ששולחים טקסט ל-TTS, עוברים על rules ועל words. מילה שמופיעה ב-words: כותבים אותה כמו ב-say. מילה חדשה שגבי מסמן: נכנסת ל-engine/pron_corrections.json ובונים מחדש.",
  "stats": {
   "lines_total": 258,
-  "approved": 177,
-  "pending": 3,
+  "approved": 180,
+  "pending": 0,
   "not_checked": 78,
-  "approved_with_niqqud": 35,
+  "approved_with_niqqud": 38,
   "approved_without_niqqud": 142,
-  "words_confirmed": 31,
-  "words_pending": 3
+  "words_confirmed": 34,
+  "words_pending": 0
  },
  "rules": [
   {
@@ -500,7 +500,7 @@
   },
   {
    "word": "מונה (מונה מים)",
-   "say": "לא נקבע עדיין",
+   "say": "המונֶה (ניקוד רק על הנ', סגול)",
    "tried": [
     "המונֶה",
     "הַמּוֹנֶה",
@@ -509,7 +509,7 @@
    "avoid": [
     "המונה בלי ניקוד בשורה 'סגרתי הכול. המונה לא זז.'"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "lines": [
     4902
    ],
@@ -518,20 +518,20 @@
    ],
    "date": "2026-12-07",
    "gabi": "המונה צריך ניקוד באות נ",
-   "picked": null
+   "picked": "a: המונֶה"
   },
   {
    "word": "פקח",
-   "say": "לא נקבע עדיין",
+   "say": "פָּקָח (דגש בפ', קמץ בפ' ובק', בלי דגש בק')",
    "tried": [
     "ניקוד מלא לכל המשפט",
     "פאקח (כתיב פונטי)",
     "פָּקָח"
    ],
    "avoid": [
-    "פַּקָּח בשורה 'מה... היה פקח?' (קול שוקו)"
+    "פַּקָּח עם דגש בק' (בשורה של שוקו יצא לא נכון)"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "lines": [
     5207
    ],
@@ -540,11 +540,11 @@
    ],
    "date": "2026-12-07",
    "gabi": "פקח דגש באותיות פ וב ק",
-   "picked": null
+   "picked": "c: פָּקָח"
   },
   {
    "word": "מקום",
-   "say": "לא נקבע עדיין",
+   "say": "מָקוֹם אֶחָד! אֲנִי הַבָּא! (ניקוד מלא לכל המשפט כשהמילה פותחת שורה)",
    "tried": [
     "מָקוֹם",
     "ניקוד מלא לכל המשפט",
@@ -553,13 +553,13 @@
    "avoid": [
     "מקום בלי ניקוד בפתיחת שורה (נקרא מְקוֹם)"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "lines": [
     5300
    ],
    "date": "2026-12-07",
    "gabi": "מקום דגש באות מ",
-   "picked": null
+   "picked": "b: ניקוד מלא לכל המשפט"
   }
  ],
  "voice_notes": [
@@ -3642,11 +3642,11 @@
    "speaker": "cat",
    "voice": "Benji",
    "text": "סגרתי הכול. המונה לא זז.",
-   "tts_text": "סגרתי הכול. המונה לא זז.",
+   "tts_text": "סגרתי הכול. המונֶה לא זז.",
    "spliced": false,
-   "niqqud": false,
-   "take": null,
-   "status": "pending",
+   "niqqud": true,
+   "take": "a",
+   "status": "approved",
    "flagged": true,
    "file": "voice/ep49/line02.mp3",
    "bank": "2026-12-07"
@@ -4107,11 +4107,11 @@
    "speaker": "shoko",
    "voice": "Knox",
    "text": "מה... היה פקח?",
-   "tts_text": "מה... היה פַּקָּח?",
+   "tts_text": "מה... היה פָּקָח?",
    "spliced": false,
    "niqqud": true,
-   "take": null,
-   "status": "pending",
+   "take": "c",
+   "status": "approved",
    "flagged": true,
    "file": "voice/ep52/line07.mp3",
    "bank": "2026-12-07"
@@ -4122,11 +4122,11 @@
    "speaker": "cat",
    "voice": "Benji",
    "text": "מקום אחד! אני הבא!",
-   "tts_text": "מקום אחד! אני הבא!",
+   "tts_text": "מָקוֹם אֶחָד! אֲנִי הַבָּא!",
    "spliced": false,
-   "niqqud": false,
-   "take": null,
-   "status": "pending",
+   "niqqud": true,
+   "take": "b",
+   "status": "approved",
    "flagged": true,
    "file": "voice/ep53/line00.mp3",
    "bank": "2026-12-07"

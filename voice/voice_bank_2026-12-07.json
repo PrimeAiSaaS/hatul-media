@@ -14,7 +14,7 @@
    9104
   ]
  },
- "pron": "7.12 17:49: גבי סימן. 41 שורות old (applied), 3 סומנו (4902, 5207, 5300) וקיבלו 3 גרסאות כל אחת (סבב 2, 10 עבודות, אחת נפסלה כי שינתה טקסט). ממתין לבחירה.",
+ "pron": "7.12 17:49: גבי סימן. 41 שורות old (applied), 3 סומנו (4902, 5207, 5300) וקיבלו 3 גרסאות כל אחת (סבב 2, 10 עבודות, אחת נפסלה כי שינתה טקסט). ממתין לבחירה. 17:58: גבי בחר 4902=a, 5207=c, 5300=b; הוחלו (הקובץ בפרק = הגרסה, sha זהה). 44/44 מאושרות.",
  "hebrew_check": "engine/VOICE_PROFILES_check_49-53.json (6 style flags, lines kept as written in the bible)",
  "lines": [
   {
@@ -61,14 +61,15 @@
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
    "text": "סגרתי הכול. המונה לא זז.",
-   "tts_text": "סגרתי הכול. המונה לא זז.",
-   "job_id": "d5a56986-78c2-4fb0-9271-53f1332711f2",
+   "tts_text": "סגרתי הכול. המונֶה לא זז.",
+   "job_id": "0df8ffa2-4fc7-4f2e-8a20-252107ba177d",
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_111906_d5a56986-78c2-4fb0-9271-53f1332711f2.mp3",
    "file": "voice/ep49/line02.mp3",
    "dur_file": 2.43,
-   "sha256_16": "e51e41f823b5020c",
-   "pron_ok": false,
-   "pron_note": "גבי 7.12: סומן, סבב 2 בדף ההגייה"
+   "sha256_16": "74c6cead20633f24",
+   "pron_ok": true,
+   "pron_note": "גבי 7.12 17:58, סבב 2",
+   "pron_take": "a"
   },
   {
    "index": 4903,
@@ -618,14 +619,15 @@
    "voice": "Knox",
    "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
    "text": "מה... היה פקח?",
-   "tts_text": "מה... היה פַּקָּח?",
-   "job_id": "750203c6-297e-4f0f-acd3-19f6712d7568",
+   "tts_text": "מה... היה פָּקָח?",
+   "job_id": "cb0ab8bb-9dd4-4153-b246-6f52a14f7912",
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_750203c6-297e-4f0f-acd3-19f6712d7568.mp3",
    "file": "voice/ep52/line07.mp3",
    "dur_file": 2.04,
-   "sha256_16": "60bcacd97be19c2f",
-   "pron_ok": false,
-   "pron_note": "גבי 7.12: סומן, סבב 2 בדף ההגייה"
+   "sha256_16": "82b3afcfe91665b3",
+   "pron_ok": true,
+   "pron_note": "גבי 7.12 17:58, סבב 2",
+   "pron_take": "c"
   },
   {
    "index": 5300,
@@ -635,14 +637,15 @@
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
    "text": "מקום אחד! אני הבא!",
-   "tts_text": "מקום אחד! אני הבא!",
-   "job_id": "7aca51c1-9afc-4fee-9f4f-ac41d8641d9d",
+   "tts_text": "מָקוֹם אֶחָד! אֲנִי הַבָּא!",
+   "job_id": "8939662b-289f-47dd-8ece-bb55e8a6f208",
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_112018_7aca51c1-9afc-4fee-9f4f-ac41d8641d9d.mp3",
    "file": "voice/ep53/line00.mp3",
    "dur_file": 1.8,
-   "sha256_16": "383f6daea31ebc4e",
-   "pron_ok": false,
-   "pron_note": "גבי 7.12: סומן, סבב 2 בדף ההגייה"
+   "sha256_16": "06be6389eae0a9cc",
+   "pron_ok": true,
+   "pron_note": "גבי 7.12 17:58, סבב 2",
+   "pron_take": "b"
   },
   {
    "index": 5301,
