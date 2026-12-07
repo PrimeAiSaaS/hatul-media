@@ -4,10 +4,11 @@
     "trigger_id": "trig_01K8PoHKFoWtvxxmeHUeChKY",
     "name": "חתול בהמתנה: הפקת פרק",
     "cron": "CRON_TZ=Asia/Jerusalem 53 9 * * *",
-    "prompt": "production_v15.md",
-    "updated_at": "2026-11-12T00:05:00+02:00",
+    "prompt": "production_v16.md",
+    "updated_at": "2026-12-07T18:40:00+02:00",
     "live_file": "HQ agents/production.md",
-    "v14_note": "13.11: no silent fallback (Gabi: all voiced); ep22 rebuild_voiced via swap_pending"
+    "v14_note": "13.11: no silent fallback (Gabi: all voiced); ep22 rebuild_voiced via swap_pending",
+    "v16_note": "7.12: §3ב four writing tools (hook library, voice profile, hebrew_check, story_timing) + meta/experiment; voices from weekly chat batch. Rollback: publish production_v15.md as HQ agents/production.md"
   },
   "sync": {
     "trigger_id": "trig_01EiuozAjMDScB9wKzowH1X6",
@@ -29,20 +30,22 @@
   "ops": {
     "trigger_id": "trig_01HvKHEiwWL5DTJjHcMp3dAV",
     "name": "חתול בהמתנה: בקר תפעול (ענן)",
-    "cron": "CRON_TZ=Asia/Jerusalem 47 21 * * *",
+    "cron": "CRON_TZ=Asia/Jerusalem 47 21 * * 0,3",
     "prompt": "ops_v8.md",
     "created_at": "2026-10-12T19:14:53Z",
     "updated_at": "2026-11-12T00:05:00+02:00",
     "live_file": "HQ agents/ops.md",
-    "old_trigger_disabled": "trig_01HzqZ5KVJ2DiwFrnH6KyStA (bound to Gabi computer, suspended device_absent 11.11; disabled 12.11)"
+    "old_trigger_disabled": "trig_01HzqZ5KVJ2DiwFrnH6KyStA (bound to Gabi computer, suspended device_absent 11.11; disabled 12.11)",
+    "cron_note": "7.12: Sun+Wed only (agents audit)"
   },
   "weekly": {
     "trigger_id": "trig_01HFxZSy1EJW5T8mzHeVsJud",
     "name": "חתול בהמתנה: סיכום שבועי ושיפור",
     "cron": "CRON_TZ=Asia/Jerusalem 57 18 * * 6",
-    "prompt": "weekly_v8.md",
-    "updated_at": "2026-11-12T00:05:00+02:00",
-    "live_file": "HQ agents/weekly.md"
+    "prompt": "weekly_v9.md",
+    "updated_at": "2026-12-07T18:40:00+02:00",
+    "live_file": "HQ agents/weekly.md",
+    "v9_note": "7.12: mandatory weekly hook experiment in meta/experiment. Rollback: weekly_v8.md"
   },
   "telegram": {
     "_note": "Approval loop (17.10, Gabi: 'אני רוצה לעשות את זה'). Production pushes a record to the Make data store and runs scenario A; Gabi taps in Telegram; scenario B writes TG| lines to the Google Doc; production/sync apply them (only exception to 'only Gabi sets approved'). Dashboard switch: meta/telegram.enabled + send_scenario_id.",
@@ -68,7 +71,9 @@
     "updated_at": "2026-11-12T00:05:00+02:00",
     "review_page": "https://claude.ai/artifact/7n77X86jYyLmTfA5kAAt1u",
     "live_file": "HQ agents/voices.md",
-    "prompt_pending": "voices_v4.md (live at HQ agents/voices.md) — the stub update needs Gabi approval on his computer; until then the task runs voices_v3 text"
+    "prompt_pending": "voices_v4.md (live at HQ agents/voices.md) — the stub update needs Gabi approval on his computer; until then the task runs voices_v3 text",
+    "enabled": false,
+    "note_20261207": "7.12: disabled (blocked 11 runs). Voices = weekly batch in project chat."
   },
   "crowd": {
     "trigger_id": "trig_01RrTUrhaEfvnjFpUCtya1bk",
@@ -106,7 +111,9 @@
     "cron": "CRON_TZ=Asia/Jerusalem 13 7 * * *",
     "prompt": "hot_v3.md",
     "live_file": "HQ agents/hot.md",
-    "updated_at": "2026-11-12T00:05:00+02:00"
+    "updated_at": "2026-11-12T00:05:00+02:00",
+    "enabled": false,
+    "note_20261207": "7.12: disabled until 5 days of stock."
   },
   "inbox": {
     "collection": "inbox",
@@ -131,5 +138,9 @@
     "since": "2026-11-13",
     "rule": "every agent reads active lessons for itself at start and writes/merges lessons at end; data writes lessons/ep<N>-data per episode at 72h; weekly merges, promotes to meta/brief.lessons.rules (max 12) and retires",
     "mirror": "claude.ai Project doc claude/LESSONS.md (updated from chat sessions)"
+  },
+  "_retired_20261207": {
+    "crowd": "send_later chain, last run 11.11; retired by Gabi 7.12",
+    "outliers": "send_later chain, last run 10.11; retired by Gabi 7.12"
   }
 }
