@@ -1,18 +1,18 @@
 {
  "name": "מילון הגייה · עברית ל-TTS",
- "built_at": "2026-12-07T19:10+02:00",
+ "built_at": "2026-12-07T19:38+02:00",
  "built_by": "tools/build_pron_dictionary.py",
  "engine": "Higgsfield text2speech_v2 (ElevenLabs). קולות: Benji = הג'ינג'י, Knox = שוקו, Delia = שרית.",
  "use": "לכל פרסום עם קול עברי (חתול בהמתנה, פייר קארדן, לקוחות): לפני ששולחים טקסט ל-TTS, עוברים על rules ועל words. מילה שמופיעה ב-words: כותבים אותה כמו ב-say. מילה חדשה שגבי מסמן: נכנסת ל-engine/pron_corrections.json ובונים מחדש.",
  "stats": {
   "lines_total": 323,
-  "approved": 209,
-  "pending": 3,
-  "not_checked": 111,
-  "approved_with_niqqud": 33,
-  "approved_without_niqqud": 176,
-  "words_confirmed": 34,
-  "words_pending": 3
+  "approved": 213,
+  "pending": 0,
+  "not_checked": 110,
+  "approved_with_niqqud": 36,
+  "approved_without_niqqud": 177,
+  "words_confirmed": 37,
+  "words_pending": 0
  },
  "rules": [
   {
@@ -562,31 +562,38 @@
    "gabi": "מקום דגש באות מ",
    "picked": "b: ניקוד מלא לכל המשפט",
    "notes": [
-    "7.12: נכשל גם באמצע שורה (5701 'מקום שלושים ואחת'), לא רק בפתיחה; נבדקים מָקוֹם לבד / עם המספר / כל המשפט"
+    "7.12: נכשל גם באמצע שורה (5701 'מקום שלושים ואחת'), לא רק בפתיחה; נבדקים מָקוֹם לבד / עם המספר / כל המשפט",
+    "7.12: באמצע שורה מספיק מָקוֹם על המילה עצמה (5701 גרסה א)"
    ]
   },
   {
    "word": "סופר (סופרמרקט)",
-   "say": null,
+   "say": "לא משתמשים: \"הסניף\" במקום \"הסופר\" (כל הניקודים נפסלו)",
    "tried": [
     "הַסּוּפֶּר",
     "הסוּפֶּר",
-    "הַסּוּפֶּרְמַרְקֶט"
+    "הַסּוּפֶּרְמַרְקֶט",
+    "הַסּוּפְּר",
+    "הסופּר",
+    "מילה אחרת: הסניף"
    ],
    "avoid": [
     "הסופר בלי ניקוד (נקרא סוֹפֵר, כותב)"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "lines": [
     5501
    ],
    "date": "2026-12-07",
    "gabi": "הסופר ניקוד באות ס",
-   "picked": null
+   "picked": "סבב 3 ג: הסניף נסגר",
+   "notes": [
+    "7.12 סבב 2: אף אחת לא טובה (גבי: ניקוד באות פ)"
+   ]
   },
   {
    "word": "מספר",
-   "say": null,
+   "say": "מִסְפָּר (ניקוד מלא על המילה)",
    "tried": [
     "מִסְפָּר",
     "מספָּר",
@@ -595,17 +602,17 @@
    "avoid": [
     "מספר בלי ניקוד ברשימת קריאות (נקרא מְסַפֵּר)"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "lines": [
     5600
    ],
    "date": "2026-12-07",
    "gabi": "מספר ניקוד באות פ",
-   "picked": null
+   "picked": "a: מִסְפָּר"
   },
   {
    "word": "תו (תו שי)",
-   "say": null,
+   "say": "לא משתמשים ב\"תו שי\": \"כרטיס מתנה\" (גם מובן יותר)",
    "tried": [
     "תּוֹ",
     "תּוֹ שַׁי",
@@ -614,13 +621,16 @@
    "avoid": [
     "תו בלי ניקוד"
    ],
-   "status": "pending",
+   "status": "confirmed",
    "lines": [
     5904
    ],
    "date": "2026-12-07",
    "gabi": "תו דגש באות ת",
-   "picked": null
+   "picked": "סבב 3 ג: כרטיס מתנה מהעבודה",
+   "notes": [
+    "7.12 סבב 2: גבי: \"לא טוב אף אחד מהם, ולא הבנתי מה הוא צריך להגיד\" → בעיית הבנה, לא רק הגייה. נבדקות מילים אחרות: שובר מתנה / גיפט קארד / כרטיס מתנה"
+   ]
   }
  ],
  "voice_notes": [
@@ -4467,12 +4477,12 @@
    "ep": "ep55",
    "speaker": "cat",
    "voice": "Benji",
-   "text": "הסופר נסגר בעוד חצי דקה. שבת.",
-   "tts_text": "הסופר נסגר בעוד חצי דקה. שבת.",
+   "text": "הסניף נסגר בעוד חצי דקה. שבת.",
+   "tts_text": "הסניף נסגר בעוד חצי דקה. שבת.",
    "spliced": false,
    "niqqud": false,
-   "take": null,
-   "status": "pending",
+   "take": "c",
+   "status": "approved",
    "flagged": true,
    "file": "voice/ep55/line01.mp3",
    "bank": "2026-12-07"
@@ -4573,11 +4583,11 @@
    "speaker": "cat",
    "voice": "Benji",
    "text": "אות גדולה! מספר! סימן! עוד אחד!",
-   "tts_text": "אות גדולה! מספר! סימן! עוד אחד!",
+   "tts_text": "אות גדולה! מִסְפָּר! סימן! עוד אחד!",
    "spliced": false,
-   "niqqud": false,
-   "take": null,
-   "status": "pending",
+   "niqqud": true,
+   "take": "a",
+   "status": "approved",
    "flagged": true,
    "file": "voice/ep56/line00.mp3",
    "bank": "2026-12-07"
@@ -4692,12 +4702,12 @@
    "ep": "ep57",
    "speaker": "cat",
    "voice": "Benji",
-   "text": "מקום שלושה! המים עולים!",
-   "tts_text": "מָקוֹם שְׁלוֹשָׁה! הַמַּיִם עוֹלִים!",
+   "text": "מקום שלישי! המים עולים!",
+   "tts_text": "מָקוֹם שְׁלִישִׁי! הַמַּיִם עוֹלִים!",
    "spliced": false,
    "niqqud": true,
-   "take": null,
-   "status": "not_checked",
+   "take": "a",
+   "status": "approved",
    "flagged": false,
    "file": "voice/ep57/line00.mp3",
    "bank": "2026-12-07"
@@ -4708,11 +4718,11 @@
    "speaker": "cat",
    "voice": "Benji",
    "text": "הכביש הוצף. מוקד העירייה. מקום שלושים ואחת.",
-   "tts_text": "הכביש הוצף. מוקד העירייה. מקום שלושים ואחת.",
+   "tts_text": "הכביש הוצף. מוקד העירייה. מָקוֹם שלושים ואחת.",
    "spliced": false,
-   "niqqud": false,
-   "take": null,
-   "status": "not_checked",
+   "niqqud": true,
+   "take": "a",
+   "status": "approved",
    "flagged": true,
    "file": "voice/ep57/line01.mp3",
    "bank": "2026-12-07"
@@ -4967,7 +4977,7 @@
    "spliced": false,
    "niqqud": false,
    "take": "old",
-   "status": "approved",
+   "status": "not_checked",
    "flagged": false,
    "file": "voice/ep59/line01.mp3",
    "bank": "2026-12-07"
@@ -5007,12 +5017,12 @@
    "ep": "ep59",
    "speaker": "sharit",
    "voice": "Delia",
-   "text": "תו שי? איזה יופי, מותק.",
-   "tts_text": "תו שי? איזה יופי, מותק.",
+   "text": "כרטיס מתנה מהעבודה? איזה יופי, מותק.",
+   "tts_text": "כרטיס מתנה מהעבודה? איזה יופי, מותק.",
    "spliced": false,
    "niqqud": false,
-   "take": null,
-   "status": "pending",
+   "take": "c",
+   "status": "approved",
    "flagged": true,
    "file": "voice/ep59/line04.mp3",
    "bank": "2026-12-07"

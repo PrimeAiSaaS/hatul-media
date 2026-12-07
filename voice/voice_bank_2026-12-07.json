@@ -969,15 +969,15 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "הסופר נסגר בעוד חצי דקה. שבת.",
-   "tts_text": "הסופר נסגר בעוד חצי דקה. שבת.",
-   "job_id": "7ed612a8-bc1c-4a52-8fa9-1829741345b4",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_161920_7ed612a8-bc1c-4a52-8fa9-1829741345b4.mp3",
+   "text": "הסניף נסגר בעוד חצי דקה. שבת.",
+   "tts_text": "הסניף נסגר בעוד חצי דקה. שבת.",
+   "job_id": "00922454-af53-45da-9234-b5a75a036b45",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_172733_00922454-af53-45da-9234-b5a75a036b45.mp3",
    "file": "voice/ep55/line01.mp3",
-   "dur_file": 2.93,
-   "sha256_16": "e69e8adbf0bbdffb",
-   "pron_ok": false,
-   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
+   "dur_file": 2.85,
+   "sha256_16": "a347a71e893f089f",
+   "pron_ok": true,
+   "pron_take": "c"
   },
   {
    "index": 5502,
@@ -1242,14 +1242,14 @@
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
    "text": "הכביש הוצף. מוקד העירייה. מקום שלושים ואחת.",
-   "tts_text": "הכביש הוצף. מוקד העירייה. מקום שלושים ואחת.",
-   "job_id": "4add2020-9dd4-4756-a6b1-89f748a2d811",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162010_4add2020-9dd4-4756-a6b1-89f748a2d811.mp3",
+   "tts_text": "הכביש הוצף. מוקד העירייה. מָקוֹם שלושים ואחת.",
+   "job_id": "b937d27a-ef0f-4760-b862-81bf56aeca4f",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_170803_b937d27a-ef0f-4760-b862-81bf56aeca4f.mp3",
    "file": "voice/ep57/line01.mp3",
-   "dur_file": 3.87,
-   "sha256_16": "ab2a17946c234569",
-   "pron_ok": false,
-   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
+   "dur_file": 4.21,
+   "sha256_16": "3674a5b2e2861e76",
+   "pron_ok": true,
+   "pron_take": "a"
   },
   {
    "index": 5702,
@@ -1537,8 +1537,9 @@
    "file": "voice/ep59/line01.mp3",
    "dur_file": 2.59,
    "sha256_16": "fae6049a35155ae4",
-   "pron_ok": true,
-   "pron_take": "old"
+   "pron_ok": false,
+   "pron_take": "old",
+   "pron_note": "נוסח חדש 7.12 (כרטיס במקום תו), 2 גרסאות בדף"
   },
   {
    "index": 5902,
@@ -1581,15 +1582,15 @@
    "speaker": "sharit",
    "voice": "Delia",
    "voice_id": "1550321e-7f5b-526e-b001-02328b03e9bc",
-   "text": "תו שי? איזה יופי, מותק.",
-   "tts_text": "תו שי? איזה יופי, מותק.",
-   "job_id": "3f2e164b-44ff-48a0-8f59-f37214f782c5",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162101_3f2e164b-44ff-48a0-8f59-f37214f782c5.mp3",
+   "text": "כרטיס מתנה מהעבודה? איזה יופי, מותק.",
+   "tts_text": "כרטיס מתנה מהעבודה? איזה יופי, מותק.",
+   "job_id": "9506eb52-d260-4aa1-b4b0-dada69675e3f",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_172733_9506eb52-d260-4aa1-b4b0-dada69675e3f.mp3",
    "file": "voice/ep59/line04.mp3",
-   "dur_file": 2.93,
-   "sha256_16": "70e59a5972a4f170",
-   "pron_ok": false,
-   "pron_note": "סומן 7.12, 3 גרסאות בדף (round 2)"
+   "dur_file": 4.13,
+   "sha256_16": "52d99dff1a8153fe",
+   "pron_ok": true,
+   "pron_take": "c"
   },
   {
    "index": 5905,
@@ -2020,6 +2021,24 @@
    "file": "voice/review/20261207/6006_b.mp3",
    "dur_file": 1.65,
    "sha256_16": "5d77a2d500eb5553"
+  },
+  {
+   "index": 5901,
+   "take": "a",
+   "speaker": "cat",
+   "tts_text": "הכרטיס פג הלילה. אני לוקח טוסטר.",
+   "job_id": "f8ca6c63-3cc3-4083-8fb7-b011cd6fe9b4",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_173726_f8ca6c63-3cc3-4083-8fb7-b011cd6fe9b4.mp3",
+   "file": "voice/review/20261207/5901_a.mp3"
+  },
+  {
+   "index": 5901,
+   "take": "b",
+   "speaker": "cat",
+   "tts_text": "כרטיס המתנה פג הלילה. אני לוקח טוסטר.",
+   "job_id": "82d2957d-bc6c-454f-827a-2dfcb41a2280",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_173728_82d2957d-bc6c-454f-827a-2dfcb41a2280.mp3",
+   "file": "voice/review/20261207/5901_b.mp3"
   }
  ],
  "season3": "7.12 18:20 (S2 בצ'אט, אישור גבי \"כן, 8 פרקים\"): 65 שורות לפרקים 54–61 (סדרה 2 עונה 3 \"סוף שנה\"), ~10 קרדיטים, sha256 65/65, הורדה בצרור דרך Chrome. ניקוד לפי engine/PRONUNCIATION_DICTIONARY (R1: בלי, חוץ מ-5404/5805 שְׁלַח, 5700/5703 מקום מנוקד מלא, 6005 סַמֵּן). hebrew_check: 0 סימונים.",
