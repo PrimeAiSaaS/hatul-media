@@ -1,0 +1,42 @@
+{
+ "pass": false,
+ "n_hits": 6,
+ "hits": [
+  {
+   "field": "line 4903 (shoko)",
+   "rule": "too_long_for_voice",
+   "detail": "7 מילים (גבול 6)",
+   "ep": "ep49"
+  },
+  {
+   "field": "line 4909 (shoko)",
+   "rule": "shoko_calm",
+   "detail": "שוקו בלי ! ובלי ... (חוץ מפרצוף הפאניקה, פעם בעונה)",
+   "ep": "ep49"
+  },
+  {
+   "field": "line 5202 (shoko)",
+   "rule": "too_long_for_voice",
+   "detail": "7 מילים (גבול 6)",
+   "ep": "ep52"
+  },
+  {
+   "field": "line 5207 (shoko)",
+   "rule": "shoko_calm",
+   "detail": "שוקו בלי ! ובלי ... (חוץ מפרצוף הפאניקה, פעם בעונה)",
+   "ep": "ep52"
+  },
+  {
+   "field": "line 5301 (cat)",
+   "rule": "too_long_for_voice",
+   "detail": "9 מילים (גבול 8)",
+   "ep": "ep53"
+  },
+  {
+   "field": "line 5309 (shoko)",
+   "rule": "shoko_calm",
+   "detail": "שוקו בלי ! ובלי ... (חוץ מפרצוף הפאניקה, פעם בעונה)",
+   "ep": "ep53"
+  }
+ ]
+}
