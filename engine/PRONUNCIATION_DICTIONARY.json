@@ -1,17 +1,17 @@
 {
  "name": "מילון הגייה · עברית ל-TTS",
- "built_at": "2026-12-07T19:38+02:00",
+ "built_at": "2026-12-07T19:43+02:00",
  "built_by": "tools/build_pron_dictionary.py",
  "engine": "Higgsfield text2speech_v2 (ElevenLabs). קולות: Benji = הג'ינג'י, Knox = שוקו, Delia = שרית.",
  "use": "לכל פרסום עם קול עברי (חתול בהמתנה, פייר קארדן, לקוחות): לפני ששולחים טקסט ל-TTS, עוברים על rules ועל words. מילה שמופיעה ב-words: כותבים אותה כמו ב-say. מילה חדשה שגבי מסמן: נכנסת ל-engine/pron_corrections.json ובונים מחדש.",
  "stats": {
   "lines_total": 323,
-  "approved": 213,
+  "approved": 214,
   "pending": 0,
-  "not_checked": 110,
-  "approved_with_niqqud": 36,
+  "not_checked": 109,
+  "approved_with_niqqud": 37,
   "approved_without_niqqud": 177,
-  "words_confirmed": 37,
+  "words_confirmed": 38,
   "words_pending": 0
  },
  "rules": [
@@ -631,6 +631,25 @@
    "notes": [
     "7.12 סבב 2: גבי: \"לא טוב אף אחד מהם, ולא הבנתי מה הוא צריך להגיד\" → בעיית הבנה, לא רק הגייה. נבדקות מילים אחרות: שובר מתנה / גיפט קארד / כרטיס מתנה"
    ]
+  },
+  {
+   "word": "מתנה (כרטיס המתנה)",
+   "say": "הַמַּתָּנָה (ניקוד על המילה)",
+   "tried": [
+    "הַמַּתָּנָה",
+    "המתָּנה",
+    "ניקוד מלא לכל המשפט"
+   ],
+   "avoid": [
+    "המתנה בלי ניקוד (נקרא הַמְתָּנָה, כמו המתנה בתור)"
+   ],
+   "status": "confirmed",
+   "lines": [
+    5901
+   ],
+   "date": "2026-12-07",
+   "gabi": "כרטיס המתנה דגש לאות ת שים ניקוד",
+   "picked": "a: הַמַּתָּנָה"
   }
  ],
  "voice_notes": [
@@ -4972,13 +4991,13 @@
    "ep": "ep59",
    "speaker": "cat",
    "voice": "Benji",
-   "text": "התו פג הלילה. אני לוקח טוסטר.",
-   "tts_text": "התו פג הלילה. אני לוקח טוסטר.",
+   "text": "כרטיס המתנה פג הלילה. אני לוקח טוסטר.",
+   "tts_text": "כרטיס הַמַּתָּנָה פג הלילה. אני לוקח טוסטר.",
    "spliced": false,
-   "niqqud": false,
-   "take": "old",
-   "status": "not_checked",
-   "flagged": false,
+   "niqqud": true,
+   "take": "a",
+   "status": "approved",
+   "flagged": true,
    "file": "voice/ep59/line01.mp3",
    "bank": "2026-12-07"
   },
