@@ -1311,13 +1311,13 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "קוד! קוד! איפה הקוד?!",
-   "tts_text": "קוד! קוד! איפה הקוד?!",
-   "job_id": "8ecd2188-88c5-4cd9-9b95-1d5450c9344e",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162041_8ecd2188-88c5-4cd9-9b95-1d5450c9344e.mp3",
+   "text": "דרכון! דרכון! הטיסה מחר בשש!",
+   "tts_text": "דרכון! דרכון! הטיסה מחר בשש!",
+   "job_id": "f6947424-045b-438f-87fe-327a33570628",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164400_f6947424-045b-438f-87fe-327a33570628.mp3",
    "file": "voice/ep58/line00.mp3",
-   "dur_file": 2.12,
-   "sha256_16": "388543dd85f54b2f"
+   "dur_file": 3.16,
+   "sha256_16": "1cf89832f5718145"
   },
   {
    "index": 5801,
@@ -1326,13 +1326,13 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "תור לרופא. משבצת אחרונה. רק קוד.",
-   "tts_text": "תור לרופא. משבצת אחרונה. רק קוד.",
-   "job_id": "79b91cc3-91b0-45fa-b761-c39423d628ce",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162042_79b91cc3-91b0-45fa-b761-c39423d628ce.mp3",
+   "text": "משרד הפנים. הדרכון פג היום. רק להחליף.",
+   "tts_text": "משרד הפנים. הדרכון פג היום. רק להחליף.",
+   "job_id": "cd8052be-54b5-4b55-9ee3-f47767826f89",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164402_cd8052be-54b5-4b55-9ee3-f47767826f89.mp3",
    "file": "voice/ep58/line01.mp3",
-   "dur_file": 3.24,
-   "sha256_16": "ac761e9b1aae07ce"
+   "dur_file": 3.55,
+   "sha256_16": "cc44fba51babdfb1"
   },
   {
    "index": 5802,
@@ -1341,13 +1341,13 @@
    "speaker": "shoko",
    "voice": "Knox",
    "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
-   "text": "הטלפון שלי לא מפסיק.",
-   "tts_text": "הטלפון שלי לא מפסיק.",
-   "job_id": "417e0004-2660-484b-a4fd-fa886fa4b0e6",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162042_417e0004-2660-484b-a4fd-fa886fa4b0e6.mp3",
+   "text": "אני רק מחדש תעודה.",
+   "tts_text": "אני רק מחדש תעודה.",
+   "job_id": "67f1f044-2e3d-4f9b-9f73-db41a34c5ee2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164400_67f1f044-2e3d-4f9b-9f73-db41a34c5ee2.mp3",
    "file": "voice/ep58/line02.mp3",
-   "dur_file": 2.85,
-   "sha256_16": "7a0672384cf36f08"
+   "dur_file": 1.65,
+   "sha256_16": "5aac2810b15fe657"
   },
   {
    "index": 5803,
@@ -1356,13 +1356,13 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "תעודת זהות. תאריך לידה. טלפון.",
-   "tts_text": "תעודת זהות. תאריך לידה. טלפון.",
-   "job_id": "79606331-27a7-4dad-82f0-48c44fe3d918",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162041_79606331-27a7-4dad-82f0-48c44fe3d918.mp3",
+   "text": "מספר שלושים! זה אני!",
+   "tts_text": "מספר שלושים! זה אני!",
+   "job_id": "0526d27b-6e3f-4ffc-b3ea-7d74a05a68e5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164400_0526d27b-6e3f-4ffc-b3ea-7d74a05a68e5.mp3",
    "file": "voice/ep58/line03.mp3",
-   "dur_file": 3.08,
-   "sha256_16": "b97d675319317e44"
+   "dur_file": 2.04,
+   "sha256_16": "12fc09ec50c4d1d6"
   },
   {
    "index": 5804,
@@ -1371,13 +1371,13 @@
    "speaker": "sharit",
    "voice": "Delia",
    "voice_id": "1550321e-7f5b-526e-b001-02328b03e9bc",
-   "text": "שלחנו לך קוד, מותק.",
-   "tts_text": "שלחנו לך קוד, מותק.",
-   "job_id": "f07f5cb4-157f-4fe7-9193-26022de8c33b",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162040_f07f5cb4-157f-4fe7-9193-26022de8c33b.mp3",
+   "text": "תעודה מזהה, מותק.",
+   "tts_text": "תעודה מזהה, מותק.",
+   "job_id": "f5654e24-8653-49ef-aa71-2f032d812e50",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164401_f5654e24-8653-49ef-aa71-2f032d812e50.mp3",
    "file": "voice/ep58/line04.mp3",
-   "dur_file": 1.65,
-   "sha256_16": "6a6ce9cdf2615c24"
+   "dur_file": 1.41,
+   "sha256_16": "568e87ee9ae25cc0"
   },
   {
    "index": 5805,
@@ -1386,43 +1386,43 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "שלח שוב... שלח שוב... בבקשה.",
-   "tts_text": "שְׁלַח שׁוּב... שְׁלַח שׁוּב... בבקשה.",
-   "job_id": "788d3830-9c51-4330-a641-c7bf570ea121",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162041_788d3830-9c51-4330-a641-c7bf570ea121.mp3",
+   "text": "הנה. הדרכון שלי.",
+   "tts_text": "הנה. הדרכון שלי.",
+   "job_id": "69546221-d3ad-4e6e-a158-bd96b9f4122b",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164401_69546221-d3ad-4e6e-a158-bd96b9f4122b.mp3",
    "file": "voice/ep58/line05.mp3",
-   "dur_file": 3.79,
-   "sha256_16": "38ae230c05a94a2b"
+   "dur_file": 1.57,
+   "sha256_16": "21e09fc7a3edc7e1"
   },
   {
    "index": 5806,
    "ep": "ep58",
    "line": 6,
-   "speaker": "shoko",
-   "voice": "Knox",
-   "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
-   "text": "קיבלתי קוד. ארבע שבע אחת שתיים.",
-   "tts_text": "קיבלתי קוד. ארבע שבע אחת שתיים.",
-   "job_id": "f469558d-3945-4829-b3a6-8deb47fd097d",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162040_f469558d-3945-4829-b3a6-8deb47fd097d.mp3",
+   "speaker": "sharit",
+   "voice": "Delia",
+   "voice_id": "1550321e-7f5b-526e-b001-02328b03e9bc",
+   "text": "פג תוקף, חמוד. צריך תעודה בתוקף.",
+   "tts_text": "פג תוקף, חמוד. צריך תעודה בתוקף.",
+   "job_id": "01f73b5e-375c-44d9-bd46-ed2365514a68",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164403_01f73b5e-375c-44d9-bd46-ed2365514a68.mp3",
    "file": "voice/ep58/line06.mp3",
-   "dur_file": 3.63,
-   "sha256_16": "dab893fc50d69096"
+   "dur_file": 3.55,
+   "sha256_16": "72b78203dd5da044"
   },
   {
    "index": 5807,
    "ep": "ep58",
    "line": 7,
-   "speaker": "sharit",
-   "voice": "Delia",
-   "voice_id": "1550321e-7f5b-526e-b001-02328b03e9bc",
-   "text": "פג תוקף, מותק.",
-   "tts_text": "פג תוקף, מותק.",
-   "job_id": "28a7f5ae-e528-4bb0-bb2d-25aff67d152e",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162101_28a7f5ae-e528-4bb0-bb2d-25aff67d152e.mp3",
+   "speaker": "shoko",
+   "voice": "Knox",
+   "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
+   "text": "קח את שלי, אחי.",
+   "tts_text": "קח את שלי, אחי.",
+   "job_id": "3ba22525-d575-45a7-b9ad-775fae62147d",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164359_3ba22525-d575-45a7-b9ad-775fae62147d.mp3",
    "file": "voice/ep58/line07.mp3",
-   "dur_file": 1.65,
-   "sha256_16": "765132f4a33f7053"
+   "dur_file": 1.07,
+   "sha256_16": "86fc5b18487898c0"
   },
   {
    "index": 5900,
@@ -1551,13 +1551,13 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "רמזורים! אופניים! עוד אחד!",
-   "tts_text": "רמזורים! אופניים! עוד אחד!",
-   "job_id": "009bbdcc-b9b0-4afa-8c3a-96c1d73c26bf",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162129_009bbdcc-b9b0-4afa-8c3a-96c1d73c26bf.mp3",
+   "text": "החבילה! החבילה שלי הגיעה!",
+   "tts_text": "החבילה! החבילה שלי הגיעה!",
+   "job_id": "c67858db-a2f9-4f3b-80de-33d7b0ff216d",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164401_c67858db-a2f9-4f3b-80de-33d7b0ff216d.mp3",
    "file": "voice/ep60/line00.mp3",
-   "dur_file": 2.85,
-   "sha256_16": "aeed8992701543ac"
+   "dur_file": 2.43,
+   "sha256_16": "d684b20d60f3c118"
   },
   {
    "index": 6001,
@@ -1566,13 +1566,13 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "הטופס נסגר בחצות. נשאר רק לאשר.",
-   "tts_text": "הטופס נסגר בחצות. נשאר רק לאשר.",
-   "job_id": "ad98e31f-76c3-4561-aa91-c9f8d036ff1e",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162130_ad98e31f-76c3-4561-aa91-c9f8d036ff1e.mp3",
+   "text": "הדואר נסגר בעוד עשר דקות. מחר היא חוזרת לשולח.",
+   "tts_text": "הדואר נסגר בעוד עשר דקות. מחר היא חוזרת לשולח.",
+   "job_id": "22c015b7-b322-4f0b-b6ff-333941882ea4",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164359_22c015b7-b322-4f0b-b6ff-333941882ea4.mp3",
    "file": "voice/ep60/line01.mp3",
-   "dur_file": 2.85,
-   "sha256_16": "844aa14a502b1730"
+   "dur_file": 4.05,
+   "sha256_16": "2a7aab794fcbf449"
   },
   {
    "index": 6002,
@@ -1581,13 +1581,13 @@
    "speaker": "shoko",
    "voice": "Knox",
    "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
-   "text": "תגיד שאתה לא רובוט.",
-   "tts_text": "תגיד שאתה לא רובוט.",
-   "job_id": "06b186ad-38e2-4974-a46b-292bfef189fe",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162128_06b186ad-38e2-4974-a46b-292bfef189fe.mp3",
+   "text": "אני רק שולח מכתב.",
+   "tts_text": "אני רק שולח מכתב.",
+   "job_id": "b5cdbaa3-b540-4c3f-ac46-4c8691bc6eb5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_b5cdbaa3-b540-4c3f-ac46-4c8691bc6eb5.mp3",
    "file": "voice/ep60/line02.mp3",
-   "dur_file": 1.41,
-   "sha256_16": "85350d30db9bb245"
+   "dur_file": 2.43,
+   "sha256_16": "d441cdd8278315be"
   },
   {
    "index": 6003,
@@ -1596,13 +1596,13 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "אני לא רובוט. לחצתי.",
-   "tts_text": "אני לא רובוט. לחצתי.",
-   "job_id": "33a85f8b-83c7-45b6-a7b2-39b7796efd52",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162130_33a85f8b-83c7-45b6-a7b2-39b7796efd52.mp3",
+   "text": "ברקוד! תעודה! הכל מוכן!",
+   "tts_text": "ברקוד! תעודה! הכל מוכן!",
+   "job_id": "3008f0f7-53df-4517-b9c9-2afcb4e27ea8",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164408_3008f0f7-53df-4517-b9c9-2afcb4e27ea8.mp3",
    "file": "voice/ep60/line03.mp3",
-   "dur_file": 1.72,
-   "sha256_16": "0563c53ce80cfe08"
+   "dur_file": 2.19,
+   "sha256_16": "fff1d64fc4c13c21"
   },
   {
    "index": 6004,
@@ -1611,13 +1611,13 @@
    "speaker": "sharit",
    "voice": "Delia",
    "voice_id": "1550321e-7f5b-526e-b001-02328b03e9bc",
-   "text": "עוד בדיקה קטנה, מותק.",
-   "tts_text": "עוד בדיקה קטנה, מותק.",
-   "job_id": "7d480f26-a3a2-4b38-8aa2-1784a05eb97d",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162129_7d480f26-a3a2-4b38-8aa2-1784a05eb97d.mp3",
+   "text": "החבילה לא פה, מותק.",
+   "tts_text": "החבילה לא פה, מותק.",
+   "job_id": "b0a86cb5-f66f-4224-8cb6-2bb99f58f831",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_b0a86cb5-f66f-4224-8cb6-2bb99f58f831.mp3",
    "file": "voice/ep60/line04.mp3",
-   "dur_file": 2.04,
-   "sha256_16": "746291f19f57f038"
+   "dur_file": 1.57,
+   "sha256_16": "9537f2a246b43f54"
   },
   {
    "index": 6005,
@@ -1626,13 +1626,13 @@
    "speaker": "cat",
    "voice": "Benji",
    "voice_id": "e6f9b893-51b1-51d3-afe9-9e0482cb7ac1",
-   "text": "סמן את כל החתולים... קל.",
-   "tts_text": "סַמֵּן את כל החתולים... קל.",
-   "job_id": "11268180-d7a0-47d0-afdb-ddb22cdfc588",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162131_11268180-d7a0-47d0-afdb-ddb22cdfc588.mp3",
+   "text": "אבל כתוב... נמסרה.",
+   "tts_text": "אבל כתוב... נמסרה.",
+   "job_id": "da10a26d-3fb3-43da-b279-a2c2b832d925",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_da10a26d-3fb3-43da-b279-a2c2b832d925.mp3",
    "file": "voice/ep60/line05.mp3",
-   "dur_file": 2.19,
-   "sha256_16": "269cdfe5ce1c27e0"
+   "dur_file": 2.04,
+   "sha256_16": "24e2b52aeb7dca27"
   },
   {
    "index": 6006,
@@ -1641,13 +1641,13 @@
    "speaker": "sharit",
    "voice": "Delia",
    "voice_id": "1550321e-7f5b-526e-b001-02328b03e9bc",
-   "text": "נכשלת, חמוד. נסה שוב מחר.",
-   "tts_text": "נכשלת, חמוד. נסה שוב מחר.",
-   "job_id": "46d39f8a-978b-4197-909c-1a76ec1944a6",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162129_46d39f8a-978b-4197-909c-1a76ec1944a6.mp3",
+   "text": "נמסרה לשכן, חמוד.",
+   "tts_text": "נמסרה לַשָּׁכֵן, חמוד.",
+   "job_id": "9d4bdb07-f04c-4920-a444-481f2a3c52ec",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_9d4bdb07-f04c-4920-a444-481f2a3c52ec.mp3",
    "file": "voice/ep60/line06.mp3",
-   "dur_file": 2.43,
-   "sha256_16": "c3ada0bf016a3c51"
+   "dur_file": 1.72,
+   "sha256_16": "ed7237332750b69e"
   },
   {
    "index": 6007,
@@ -1656,13 +1656,13 @@
    "speaker": "shoko",
    "voice": "Knox",
    "voice_id": "195e386a-cb61-5c1b-a53b-0e2f0669c408",
-   "text": "שכחת את עצמך, אחי.",
-   "tts_text": "שכחת את עצמך, אחי.",
-   "job_id": "25a800ae-6975-47fe-a8b3-69ac8310e505",
-   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_162149_25a800ae-6975-47fe-a8b3-69ac8310e505.mp3",
+   "text": "אה. זאת שלך, אחי?",
+   "tts_text": "אה. זאת שלך, אחי?",
+   "job_id": "2b3847e4-72b9-4f48-82dd-d1d22ca406fc",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164408_2b3847e4-72b9-4f48-82dd-d1d22ca406fc.mp3",
    "file": "voice/ep60/line07.mp3",
-   "dur_file": 1.65,
-   "sha256_16": "a56061a6a09ebbec"
+   "dur_file": 1.96,
+   "sha256_16": "d1fbb1853487d07c"
   },
   {
    "index": 6100,
@@ -1857,7 +1857,127 @@
    "job_id": "e1752e3e-bad4-4877-bc72-59482d541336",
    "file": "voice/review/20261207/5300_c.mp3",
    "sha256_16": "2790845eac161f07"
+  },
+  {
+   "index": 5804,
+   "take": "b",
+   "speaker": "sharit",
+   "tts_text": "תעודה מְזַהָה, מותק.",
+   "job_id": "de968f6d-da25-475d-836b-b6d149e68853",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_de968f6d-da25-475d-836b-b6d149e68853.mp3",
+   "file": "voice/review/20261207/5804_b.mp3",
+   "dur_file": 1.8,
+   "sha256_16": "ada85ce44f4dfde8"
+  },
+  {
+   "index": 6005,
+   "take": "b",
+   "speaker": "cat",
+   "tts_text": "אבל כתוב... נִמְסְרָה.",
+   "job_id": "69af7791-525d-4f4f-872b-7872efbdda3f",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_69af7791-525d-4f4f-872b-7872efbdda3f.mp3",
+   "file": "voice/review/20261207/6005_b.mp3",
+   "dur_file": 1.96,
+   "sha256_16": "93d93392dce00e2a"
+  },
+  {
+   "index": 6006,
+   "take": "b",
+   "speaker": "sharit",
+   "tts_text": "נמסרה לשכן, חמוד.",
+   "job_id": "c4801d21-a1bc-43dc-a190-d78675f150bc",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Ei78lFsofonGhFuVbT8LEWNxTa/hf_20261207_164406_c4801d21-a1bc-43dc-a190-d78675f150bc.mp3",
+   "file": "voice/review/20261207/6006_b.mp3",
+   "dur_file": 1.65,
+   "sha256_16": "5d77a2d500eb5553"
   }
  ],
- "season3": "7.12 18:20 (S2 בצ'אט, אישור גבי \"כן, 8 פרקים\"): 65 שורות לפרקים 54–61 (סדרה 2 עונה 3 \"סוף שנה\"), ~10 קרדיטים, sha256 65/65, הורדה בצרור דרך Chrome. ניקוד לפי engine/PRONUNCIATION_DICTIONARY (R1: בלי, חוץ מ-5404/5805 שְׁלַח, 5700/5703 מקום מנוקד מלא, 6005 סַמֵּן). hebrew_check: 0 סימונים."
+ "season3": "7.12 18:20 (S2 בצ'אט, אישור גבי \"כן, 8 פרקים\"): 65 שורות לפרקים 54–61 (סדרה 2 עונה 3 \"סוף שנה\"), ~10 קרדיטים, sha256 65/65, הורדה בצרור דרך Chrome. ניקוד לפי engine/PRONUNCIATION_DICTIONARY (R1: בלי, חוץ מ-5404/5805 שְׁלַח, 5700/5703 מקום מנוקד מלא, 6005 סַמֵּן). hebrew_check: 0 סימונים.",
+ "season3_swap": {
+  "at": "2026-12-07T19:00:00+02:00",
+  "why": "גבי 7.12: אם הניתוח לפי נושא מאשר, להחליף 2 נושאים חלשים בנושאים שהוכחו. ep58 קוד SMS -> הדרכון פג (משרד הפנים); ep60 אני לא רובוט -> נמסרה לשכן (דואר).",
+  "retired": [
+   {
+    "index": 5800,
+    "text": "קוד! קוד! איפה הקוד?!",
+    "file": "voice/ep58/line00.mp3"
+   },
+   {
+    "index": 5801,
+    "text": "תור לרופא. משבצת אחרונה. רק קוד.",
+    "file": "voice/ep58/line01.mp3"
+   },
+   {
+    "index": 5802,
+    "text": "הטלפון שלי לא מפסיק.",
+    "file": "voice/ep58/line02.mp3"
+   },
+   {
+    "index": 5803,
+    "text": "תעודת זהות. תאריך לידה. טלפון.",
+    "file": "voice/ep58/line03.mp3"
+   },
+   {
+    "index": 5804,
+    "text": "שלחנו לך קוד, מותק.",
+    "file": "voice/ep58/line04.mp3"
+   },
+   {
+    "index": 5805,
+    "text": "שלח שוב... שלח שוב... בבקשה.",
+    "file": "voice/ep58/line05.mp3"
+   },
+   {
+    "index": 5806,
+    "text": "קיבלתי קוד. ארבע שבע אחת שתיים.",
+    "file": "voice/ep58/line06.mp3"
+   },
+   {
+    "index": 5807,
+    "text": "פג תוקף, מותק.",
+    "file": "voice/ep58/line07.mp3"
+   },
+   {
+    "index": 6000,
+    "text": "רמזורים! אופניים! עוד אחד!",
+    "file": "voice/ep60/line00.mp3"
+   },
+   {
+    "index": 6001,
+    "text": "הטופס נסגר בחצות. נשאר רק לאשר.",
+    "file": "voice/ep60/line01.mp3"
+   },
+   {
+    "index": 6002,
+    "text": "תגיד שאתה לא רובוט.",
+    "file": "voice/ep60/line02.mp3"
+   },
+   {
+    "index": 6003,
+    "text": "אני לא רובוט. לחצתי.",
+    "file": "voice/ep60/line03.mp3"
+   },
+   {
+    "index": 6004,
+    "text": "עוד בדיקה קטנה, מותק.",
+    "file": "voice/ep60/line04.mp3"
+   },
+   {
+    "index": 6005,
+    "text": "סמן את כל החתולים... קל.",
+    "file": "voice/ep60/line05.mp3"
+   },
+   {
+    "index": 6006,
+    "text": "נכשלת, חמוד. נסה שוב מחר.",
+    "file": "voice/ep60/line06.mp3"
+   },
+   {
+    "index": 6007,
+    "text": "שכחת את עצמך, אחי.",
+    "file": "voice/ep60/line07.mp3"
+   }
+  ],
+  "retired_files": "voice/retired/ep58_sms_20261207, voice/retired/ep60_captcha_20261207"
+ }
 }
