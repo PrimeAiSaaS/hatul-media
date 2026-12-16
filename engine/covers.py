@@ -7,6 +7,7 @@ import make_video as m
 OUT = os.path.join(m.OUTDIR, 'covers'); os.makedirs(OUT, exist_ok=True)
 BRAND = (255, 204, 64)
 EPISODES = [
+    ('ep55_item_norm.mp4', 12.4, 55, 'פריט לא מזוהה'),   # the peak hold: elbow on the scale, the paid screen (no subtitle from 17.65)
     ('ep54_hazer_norm.mp4', 18.7, 54, 'החזר המס נמחק בחצות'),   # the peak hold: paw on שלח, the spinner, 00:01  # file, frame time (no on-screen caption there), episode number, title
     ('cat_on_hold.mp4', 9.8, 1, 'ביטוח לאומי'),
     ('ep2_bank_sms.mp4', 9.8, 2, 'קוד ה-SMS'),
