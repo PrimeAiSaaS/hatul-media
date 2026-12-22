@@ -38,6 +38,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUTDIR = m.OUTDIR
 VDIR = os.path.join(HERE, 'voice', 'ep60', 'proc')
 META = {int(k): v for k, v in json.load(open(os.path.join(VDIR, 'meta.json'))).items()}
+TRIM = {7: 0.85}                            # the tag keeps "זאת שלך, אחי?" so the break sits in the last 2.5 s (story_timing)
+for _k, _v in TRIM.items():
+    META[_k]['env'] = META[_k]['env'][int(_v * FPS):]; META[_k]['dur'] = META[_k]['dur'] - _v
 D = {k: v['dur'] for k, v in META.items()}
 GOLD = (255, 196, 40); GREEN = (40, 170, 80); RED = (214, 44, 52)
 POST_RED = (178, 40, 44); PARCEL = (196, 148, 92); PARCEL_D = (120, 84, 44); TAPE = (232, 204, 140)
@@ -62,7 +65,7 @@ def segments(i, gap_frames=4, thr=0.08):
 SEG = {i: segments(i) for i in META}
 
 # ------------------------------------------------------------------ timeline
-COLD_END = round(D[0] + 0.25, 2)            # "החבילה! החבילה שלי הגיעה!" (the phone to the lens)
+COLD_END = round(D[0] + 0.55, 2)            # "החבילה! החבילה שלי הגיעה!" (the phone to the lens)
 RW = (COLD_END, COLD_END + 0.28)
 T0 = RW[1]
 L = {}
@@ -76,17 +79,19 @@ SLIP = L[2] + 1.2                           # the parcel slips from under Shoko'
 CHK2 = L[3] + 0.75                          # תעודה ✓
 STEP = (L[3] + D[3] - 0.1, L[3] + D[3] + 0.55)
 CHK3 = STEP[1] + 0.05; GOLDT = CHK3 + 0.04  # אשנב ✓ gold
-L[4] = CHK3 + 0.55                          # twist: Sharit: "החבילה לא פה, מותק."
-L[5] = L[4] + D[4] + 0.10                   # peak: "אבל כתוב... נמסרה." (tracking screen)
-HOLD = (L[5] + D[5] + 0.02, L[5] + D[5] + 0.50)
-BREAK = HOLD[1]
-L[6] = BREAK + 0.22                         # "נמסרה לשכן, חמוד."
-TAG = L[6] + D[6] + 0.05
+SHOW = CHK3 + 0.30                          # insert: barcode + ID up to the window
+L[4] = CHK3 + 1.20                          # twist: Sharit: "החבילה לא פה, מותק."
+TRACK = L[4] + D[4] + 0.10                  # he refreshes the tracking screen
+L[5] = L[4] + D[4] + 0.85                   # peak: "אבל כתוב... נמסרה." (tracking screen)
+HOLD = (L[5] + D[5] + 0.02, L[5] + D[5] + 1.15)
+L[6] = HOLD[1]                              # "נמסרה לשכן, חמוד."
+BREAK = L[6] + 0.60                         # the word "לשכן" lands: the shutter slams
+L[7] = L[6] + D[6] - 0.02                   # Shoko: "זאת שלך, אחי?" (5007 trimmed; the parcel turns around)
+TAG = L[7] - 0.12
 STAMP = TAG - 0.45
-L[7] = TAG + 0.12                           # Shoko: "אה. זאת שלך, אחי?" (the parcel turns around)
-FLIP = L[7] + 0.15
-FOLLOW = L[7] + D[7] - 0.25
-DUR = round(L[7] + D[7] + 1.4, 2)
+FLIP = L[7] + 0.10
+DUR = round(L[7] + D[7] + 0.22, 2)
+FOLLOW = DUR - 1.2
 NF = int(round(DUR * FPS))
 OCC = [(k, (0.0 if k == 0 else L[k])) for k in range(8)]
 SPEAKER = {0: 'cat', 1: 'cat', 3: 'cat', 5: 'cat', 2: 'shoko', 7: 'shoko', 4: 'sh', 6: 'sh'}
@@ -99,7 +104,7 @@ SUBS = {
     4: [['החבילה לא פה, מותק.']],
     5: [['אבל כתוב... נמסרה.']],
     6: [['נמסרה לשכן, חמוד.']],
-    7: [['אה. זאת שלך, אחי?']],
+    7: [['זאת שלך, אחי?']],
 }
 SUB_TIMES = []
 for k_, (li, s0) in enumerate(OCC):
@@ -113,12 +118,11 @@ for k_, (li, s0) in enumerate(OCC):
         a = s0 + max(0.0, starts[k] - 0.05); b = s0 + (starts[k + 1] - 0.05 if k + 1 < n else D[li] + 0.2)
         b = min(b, nxt - 0.03)
         if s0 == 0.0: b = min(b, COLD_END)
-        if li == 7: b = min(b, FOLLOW - 0.02)
         SUB_TIMES.append((a, b, c, li))
 
 SHOTS = [('close', 0.0, COLD_END), ('rewind', COLD_END, T0), ('wide', T0, L[2]), ('shoko', L[2], L[3]),
-         ('hands', L[3], STEP[0]), ('wide', STEP[0], L[4]), ('till', L[4], L[5]), ('screen', L[5], BREAK),
-         ('till', BREAK, TAG), ('tag', TAG, DUR + 1)]
+         ('hands', L[3], STEP[0]), ('wide', STEP[0], SHOW), ('hands', SHOW, L[4]), ('till', L[4], TRACK), ('screen', TRACK, L[6]),
+         ('till', L[6], TAG), ('tag', TAG, DUR + 1)]
 HOOK = ['החבילה הגיעה?', '10 דקות עד שהדואר נסגר']
 FOLLOW_TXT = ['הפרק הבא: תמונה לרישיון']
 HOOK_END = COLD_END + 0.28
@@ -528,7 +532,7 @@ def draw_frame(i):
     if BREAK <= t < BREAK + 0.5 and int(t * 10) % 2 == 0:
         frame.alpha_composite(Image.new('RGBA', frame.size, (200, 0, 0, 40)))
     if RW[0] <= t < RW[1]: B.rewind_overlay(frame, t)
-    for s_ in (L[2], L[3], L[4], L[5], TAG):
+    for s_ in (L[2], L[3], SHOW, L[4], TRACK, L[6], TAG):
         if s_ <= t < s_ + 0.06: frame.alpha_composite(Image.new('RGBA', frame.size, (255, 255, 255, int(90 * (1 - (t - s_) / 0.06)))))
     if t >= DUR - 0.25:
         k_ = (t - (DUR - 0.25)) / 0.25
@@ -567,6 +571,7 @@ def build_audio(path):
     tt_ = lambda d_: np.arange(int(d_ * SR)) / SR
     for i0, s0 in OCC:
         y = np.load(os.path.join(VDIR, f'line{i0:03d}.npy')).astype(np.float64)
+        if i0 in TRIM: y = y[int(TRIM[i0] * SR):]
         add(voice, y, s0, 0.95)
     def whoosh(t0, g=0.06, wl=0.16): add(sfx, m.bandpass(nz(wl), 600, 5000) * np.sin(np.pi * tt_(wl) / wl) ** 2, t0 - 0.08, g)
     def thud(g=0.9):
@@ -587,7 +592,7 @@ def build_audio(path):
     fr_ = 300 + 1600 * (tr / rl) + 260 * np.sign(np.sin(2 * np.pi * 11 * tr))
     add(sfx, m.bandpass(np.sign(np.sin(2 * np.pi * np.cumsum(fr_) / SR)) * 0.6 + 0.4 * nz(rl), 400, 6000) * np.sin(np.pi * tr / rl), RW[0], 0.16)
     add(sfx, m.bandpass(nz(DUR), 200, 1500) * 0.4, 0.0, 0.015)
-    for t_ in (L[2], L[3], L[4], L[5], TAG): whoosh(t_ + 0.05, 0.07, 0.22)
+    for t_ in (L[2], L[3], SHOW, L[4], TRACK, L[6], TAG): whoosh(t_ + 0.05, 0.07, 0.22)
     rattle(NOTCH, 0.3, 0.22); add(sfx, thud(0.45), NOTCH + 0.16)
     rattle(NOTCH2, 0.3, 0.2); add(sfx, thud(0.4), NOTCH2 + 0.16)
     whoosh(SLIP + 0.1, 0.08, 0.2); add(sfx, thud(0.35), SLIP + 0.36)
@@ -614,7 +619,7 @@ def beats():
     r = lambda x: round(float(x), 2)
     return dict(dur=DUR, want_on_screen=0.0, wins=[r(CHK1), r(CHK2), r(CHK3)],
                 beats=[0.0, 0.3, r(COLD_END), r(L[1]), r(NOTCH), r(CHK1), r(NOTCH2), r(SLIP), r(L[2]), r(L[3]), r(CHK2), r(STEP[0]), r(CHK3),
-                       r(L[4]), r(L[5]), r(HOLD[0]), r(BREAK), r(STAMP), r(TAG), r(FLIP), r(FOLLOW)],
+                       r(SHOW), r(L[4]), r(TRACK), r(L[5]), r(HOLD[0]), r(BREAK), r(STAMP), r(TAG), r(FLIP), r(FOLLOW)],
                 plant=[0.0, r(L[2])], peak=r(L[5]), **{'break': r(BREAK)})
 
 def _init_worker(): init_all()

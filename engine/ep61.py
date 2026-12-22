@@ -35,6 +35,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUTDIR = m.OUTDIR
 VDIR = os.path.join(HERE, 'voice', 'ep61', 'proc')
 META = {int(k): v for k, v in json.load(open(os.path.join(VDIR, 'meta.json'))).items()}
+KEEP = {6: 1.50}                            # the break line keeps "העיניים עצומות, חמוד." (drops "לתור.") so the break sits in the last 2.5 s
+for _k, _v in KEEP.items():
+    META[_k]['env'] = META[_k]['env'][:int(_v * FPS)]; META[_k]['dur'] = _v
 D = {k: v['dur'] for k, v in META.items()}
 GOLD = (255, 196, 40); GREEN = (40, 170, 80); RED = (214, 44, 52)
 POST_RED = (178, 40, 44); PARCEL = (196, 148, 92); PARCEL_D = (120, 84, 44); TAPE = (232, 204, 140)
@@ -59,7 +62,7 @@ def segments(i, gap_frames=4, thr=0.08):
 SEG = {i: segments(i) for i in META}
 
 # ------------------------------------------------------------------ timeline
-COLD_END = round(D[0] + 0.2, 2)
+COLD_END = round(D[0] + 0.5, 2)
 RW = (COLD_END, COLD_END + 0.28)
 T0 = RW[1]
 L = {}
@@ -67,22 +70,24 @@ L[1] = T0 + 0.05                  # "הרישיון פג היום. רק תמונ
 CHK1 = L[1] + 0.9                 # פנים במרכז ✓
 CHK2 = L[1] + D[1] - 0.15         # בלי משקפיים ✓
 L[2] = L[1] + D[1] + 0.12         # Shoko: "תחייך. זה לעשר שנים."
-L[3] = L[2] + D[2] + 0.08         # "פלאש! יצאתי מושלם!"
+L[3] = L[2] + D[2] + 0.30         # "פלאש! יצאתי מושלם!"
 FLASH = L[3] + 0.02
 SHOW = L[2] + 1.05                # Shoko pushes his new licence to the lens
-L[4] = L[3] + D[3] + 0.15         # Sharit: "אני מדפיסה לך, מותק."
+RETAKE1 = L[3] + D[3] + 0.25      # the booth flashes again (he blinks: the plant)
+RETAKE2 = RETAKE1 + 0.75
+L[4] = RETAKE2 + 1.10             # Sharit: "אני מדפיסה לך, מותק."
 CHK3 = L[4] + 0.95
 GOLDT = CHK3 + 0.04
-L[5] = L[4] + D[4] + 0.12         # "רישיון חדש... עוד שנייה."
-HOLD = (L[5] + D[5] + 0.02, L[5] + D[5] + 0.45)
-BREAK = HOLD[1]
-L[6] = BREAK + 0.25               # "העיניים עצומות, חמוד. לתור."
+L[5] = L[4] + D[4] + 0.90         # "רישיון חדש... עוד שנייה." (the printer rattles first)
+HOLD = (L[5] + D[5] + 0.02, L[5] + D[5] + 1.70)
+BREAK = HOLD[1]                   # the card pops: eyes shut
+L[6] = BREAK - 0.50               # "העיניים עצומות, חמוד." ("עצומות" lands on the card)
 STAMP = L[6] + D[6] - 0.45
-BACK = L[6] + D[6] + 0.15         # back at the end of the booth line
-TAG = BACK + 0.95
-L[7] = TAG + 0.25                 # Shoko: "אני יצאתי טוב."
-FOLLOW = L[7] + D[7] - 0.1
-DUR = round(L[7] + D[7] + 1.55, 2)
+L[7] = L[6] + D[6]                # Shoko: "אני יצאתי טוב."
+TAG = L[7] - 0.15
+BACK = TAG
+DUR = round(L[7] + D[7] + 0.10, 2)
+FOLLOW = DUR - 1.2
 NF = int(round(DUR * FPS))
 OCC = [(k, (0.0 if k == 0 else L[k])) for k in range(8)]
 SPEAKER = {0: 'cat', 1: 'cat', 3: 'cat', 5: 'cat', 2: 'shoko', 7: 'shoko', 4: 'sh', 6: 'sh'}
@@ -94,7 +99,7 @@ SUBS = {
     3: [['פלאש! יצאתי מושלם!']],
     4: [['אני מדפיסה לך, מותק.']],
     5: [['רישיון חדש...'], ['עוד שנייה.']],
-    6: [['העיניים עצומות, חמוד.'], ['לתור.']],
+    6: [['העיניים עצומות, חמוד.']],
     7: [['אני יצאתי טוב.']],
 }
 SUB_TIMES = []
@@ -109,12 +114,11 @@ for k_, (li, s0) in enumerate(OCC):
         a = s0 + max(0.0, starts[k] - 0.05); b = s0 + (starts[k + 1] - 0.05 if k + 1 < n else D[li] + 0.2)
         b = min(b, nxt - 0.03)
         if s0 == 0.0: b = min(b, COLD_END)
-        if li == 7: b = min(b, FOLLOW - 0.02)
         SUB_TIMES.append((a, b, c, li))
 
 SHOTS = [('close', 0.0, COLD_END), ('rewind', COLD_END, T0), ('booth', T0, L[2]), ('shoko', L[2], L[3]),
-         ('flash', L[3], L[4]), ('till', L[4], L[5]), ('printer', L[5], BREAK), ('card', BREAK, BACK),
-         ('line', BACK, TAG), ('tag', TAG, DUR + 1)]
+         ('flash', L[3], L[4]), ('till', L[4], L[5]), ('printer', L[5], BREAK), ('card', BREAK, TAG),
+         ('tag', TAG, DUR + 1)]
 HOOK = ['חידוש רישיון?', 'רק תמונה אחת']
 FOLLOW_TXT = ['סוף העונה. מי יצא יותר טוב?']
 HOOK_END = COLD_END + 0.28
@@ -141,7 +145,7 @@ def mouth_of(t, who, rest='flat', loud='w'):
     if v > 0.12: return 'smile_small'
     return rest
 
-FLASHES = [0.0, CHK1, CHK2, FLASH]
+FLASHES = [0.0, CHK1, CHK2, FLASH, RETAKE1, RETAKE2]
 
 def blink(t):
     return any(f + 0.05 <= t < f + 0.3 for f in FLASHES[1:])
@@ -393,7 +397,7 @@ def chips(frame, t, y=CHIP_Y):
             d.ellipse([bx - 16 * sc, y - 16 * sc, bx + 16 * sc, y + 16 * sc], outline=ink, width=4)
 
 def stamp(frame, t):
-    if not (STAMP <= t < BACK): return
+    if not (STAMP <= t < TAG): return
     u = t - STAMP
     sc = 1.0 + 1.4 * math.exp(-u * 16)
     lay = Image.new('RGBA', (560, 210), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
@@ -500,6 +504,7 @@ def build_audio(path):
     tt_ = lambda d_: np.arange(int(d_ * SR)) / SR
     for i0, s0 in OCC:
         y = np.load(os.path.join(VDIR, f'line{i0:03d}.npy')).astype(np.float64)
+        if i0 in KEEP: y = y[:int(KEEP[i0] * SR)]
         add(voice, y, s0, 0.95)
     def whoosh(t0, g=0.06, wl=0.16): add(sfx, m.bandpass(nz(wl), 600, 5000) * np.sin(np.pi * tt_(wl) / wl) ** 2, t0 - 0.08, g)
     def thud(g=0.9):
@@ -546,7 +551,7 @@ def build_audio(path):
 def beats():
     r = lambda x: round(float(x), 2)
     return dict(dur=DUR, want_on_screen=0.0, wins=[r(CHK1), r(CHK2), r(CHK3)],
-                beats=sorted([0.0, 0.3, r(COLD_END), r(L[1]), r(CHK1), r(CHK2), r(L[2]), r(SHOW), r(L[3]), r(L[4]), r(CHK3), r(L[5]), r(HOLD[0]), r(BREAK), r(STAMP), r(BACK), r(TAG), r(FOLLOW)]),
+                beats=sorted([0.0, 0.3, r(COLD_END), r(L[1]), r(CHK1), r(CHK2), r(L[2]), r(SHOW), r(L[3]), r(RETAKE1), r(RETAKE2), r(L[4]), r(CHK3), r(L[5]), r(HOLD[0]), r(BREAK), r(STAMP), r(TAG), r(FOLLOW)]),
                 plant=[0.0, r(L[2]), r(L[3])], peak=r(L[5]), **{'break': r(BREAK)})
 
 def _init_worker(): init_all()

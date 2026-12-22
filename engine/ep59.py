@@ -36,6 +36,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUTDIR = m.OUTDIR
 VDIR = os.path.join(HERE, 'voice', 'ep59', 'proc')
 META = {int(k): v for k, v in json.load(open(os.path.join(VDIR, 'meta.json'))).items()}
+TRIM = {7: 1.55}                            # the tag keeps only "במזומן." so the break sits in the last 2.5 s (story_timing)
+for _k, _v in TRIM.items():
+    META[_k]['env'] = META[_k]['env'][int(_v * FPS):]; META[_k]['dur'] = META[_k]['dur'] - _v
 D = {k: v['dur'] for k, v in META.items()}
 GOLD = (255, 196, 40); GREEN = (40, 170, 80); RED = (214, 44, 52); BLUE = (30, 90, 170); PURPLE = (120, 60, 170)
 SHARIT_SUB = (255, 182, 210); SHOKO_SUB = (190, 230, 120)
@@ -70,23 +73,26 @@ RW = (COLD_END, COLD_END + 0.28)
 T0 = RW[1]
 L = {}
 L[1] = T0 + 0.05                            # wide (the line at the till): "כרטיס המתנה פג הלילה. אני לוקח טוסטר."
-CHK1 = L[1] + 1.6                           # מוצר ✓ (he lifts the toaster box)
+PUNCH = L[1] + 0.95                         # cut: punch-in on the ginger and the card
+CHK1 = L[1] + ss(1, 1) + 0.05               # מוצר ✓ (he lifts the toaster box on "אני לוקח טוסטר")
 L[2] = L[1] + D[1] + 0.06                   # Shoko behind him, cash in paw: "אני משלם במזומן."
-CHK2 = L[2] + D[2] + 0.10                   # תור ✓ (the customer ahead leaves, "הבא בתור" lights, he steps up)
+RECEIPT = L[2] + 1.15                       # cut: the till prints, the customer ahead takes his bag
+CHK2 = RECEIPT + 1.20                       # תור ✓ ("הבא בתור", he steps up)
 STEP = (CHK2 - 0.15, CHK2 + 0.35)
-L[3] = CHK2 + 0.40                          # twist (till shot): "שרית?! גם בחנות?!"
+L[3] = CHK2 + 0.60                          # twist (till shot): "שרית?! גם בחנות?!"
 L[4] = L[3] + D[3] + 0.06                   # Sharit: "כרטיס מתנה מהעבודה? איזה יופי, מותק."
 CHK3 = L[4] + D[4] - 0.55; GOLDT = CHK3 + 0.04   # סריקה ✓ gold (she scans the toaster: beep)
-L[5] = L[4] + D[4] + 0.06                   # peak (counter close): "טוסטר... משלי... סוף סוף."
-HOLD = (L[5] + D[5] + 0.02, L[5] + D[5] + 0.50)
+CARD = L[4] + D[4] + 0.06                   # counter close: his card slides onto the reader
+L[5] = CARD + 1.00                          # peak: "טוסטר... משלי... סוף סוף."
+HOLD = (L[5] + D[5] + 0.02, L[5] + D[5] + 0.95)
 BREAK = HOLD[1]                             # the card on the reader: the till beeps red
-L[6] = BREAK + 0.28                         # Sharit: "לא מכבדים פה, חמוד."
-BWIDE = BREAK + 0.80                        # till shot: his frozen face, the sign behind the plant revealed
-TAG = L[6] + D[6] + 0.05                    # Shoko's cash on the counter, he takes the toaster
+L[6] = BREAK + 0.15                         # Sharit: "לא מכבדים פה, חמוד."
+BWIDE = BREAK + 0.70                        # till shot: his frozen face, the sign behind the plant revealed
+TAG = BREAK + 1.38                          # Shoko's cash on the counter, he takes the toaster
 STAMP = TAG - 0.45
-L[7] = TAG + 0.10                           # "טוסטר אחד. במזומן."
-FOLLOW = L[7] + D[7] - 0.25
-DUR = round(L[7] + D[7] + 1.15, 2)
+L[7] = TAG + 0.10                           # "במזומן." (5907 trimmed to its last word)
+DUR = round(L[7] + D[7] + 0.12, 2)
+FOLLOW = DUR - 1.2
 NF = int(round((LIMIT or DUR) * FPS))
 OCC = [(k, (0.0 if k == 0 else L[k])) for k in range(8)]
 SPEAKER = {0: 'cat', 1: 'cat', 3: 'cat', 5: 'cat', 2: 'shoko', 7: 'shoko', 4: 'sh', 6: 'sh'}
@@ -99,7 +105,7 @@ SUBS = {
     4: [['כרטיס מתנה מהעבודה?'], ['איזה יופי, מותק.']],
     5: [['טוסטר... משלי...'], ['סוף סוף.']],
     6: [['לא מכבדים פה, חמוד.']],
-    7: [['טוסטר אחד. במזומן.']],
+    7: [['במזומן.']],
 }
 SUB_TIMES = []
 for k_, (li, s0) in enumerate(OCC):
@@ -114,11 +120,10 @@ for k_, (li, s0) in enumerate(OCC):
         b = min(b, nxt - 0.03)
         if s0 == 0.0: b = min(b, COLD_END)
         if li == 5: b = min(b, HOLD[0] + 0.05)
-        if li == 7: b = min(b, FOLLOW - 0.02)
         SUB_TIMES.append((a, b, c, li))
 
-SHOTS = [('close', 0.0, COLD_END), ('rewind', COLD_END, T0), ('wide', T0, L[3]), ('till', L[3], L[5]),
-         ('counter', L[5], BWIDE), ('till', BWIDE, TAG), ('counter', TAG, DUR + 1)]
+SHOTS = [('close', 0.0, COLD_END), ('rewind', COLD_END, T0), ('wide', T0, RECEIPT), ('tillc', RECEIPT, CHK2), ('wide', CHK2, L[3]),
+         ('till', L[3], CARD), ('counter', CARD, BWIDE), ('till', BWIDE, TAG), ('counter', TAG, DUR + 1)]
 HOOK = ['מי שקיבל כרטיס מתנה', 'מהעבודה:']
 TOPCAPS = [(0.0, COLD_END + 0.28, HOOK)]
 HOOK_END = max(t1 for _, t1, _ in TOPCAPS)
@@ -369,23 +374,42 @@ def scene_counter(t, i):
     d.rounded_rectangle([S(500), S(1360), S(700), S(1500)], radius=S(16), fill=(40, 42, 50), outline=(10, 10, 12), width=iw(5))   # the card reader
     E(d, 600, 1390, 10, 10, fill=(255, 40, 40) if t >= BREAK and int(t * 8) % 2 == 0 else (60, 220, 100))
     bx = 850
-    if t >= TAG + 0.35: bx = lerp(850, 1350, ease_in(clamp((t - TAG - 0.35) / 0.5)))
+    if t >= TAG + 0.22: bx = lerp(850, 1350, ease_in(clamp((t - TAG - 0.22) / 0.4)))
     toaster_box(d, bx, 1560, 1.0, 6)
-    u = ease_out(clamp((t - L[5]) / 0.5))
+    u = ease_out(clamp((t - CARD) / 0.5))
     cx_ = lerp(-150, 600, u)
     gift_card(d, (cx_, 1440), 0.9, -4)
-    if t < L[5] + 0.7:
+    if t < CARD + 0.7:
         capsule(d, (-120, 1700), (cx_ - 120, 1500), 80, GINGER['FUR'], GINGER['OUT'], 5); paw(d, (cx_ - 120, 1500), GINGER, 0, 1.1)
+    if t < TAG:                                                              # his face: the peak, then frozen
+        head(img, ginger_state(t), i, 190, 1710, 0.72, 8, GINGER, shades='none', pick=False)
+        d = ImageDraw.Draw(img)
     if t >= TAG:                                                             # the tag: cash down, the same toaster taken
         v = ease_out(clamp((t - TAG) / 0.3))
         cash(d, (lerp(1250, 760, v), 1760), 1.2, 6)
-        px = lerp(1250, 780, v) if t < TAG + 0.35 else bx - 60
+        px = lerp(1250, 780, v) if t < TAG + 0.22 else bx - 60
         capsule(d, (1320, 1950), (px + 120, 1700), 70, SHOKO['FUR'], SHOKO['OUT'], 5); paw(d, (px + 120, 1700), SHOKO, 0, 1.0)
+    return img
+
+def scene_tillc(t, i):
+    """insert: the till from the customer's side; the receipt prints, the customer ahead's bag leaves, 'הבא בתור'"""
+    img = STORE_BLUR.copy(); d = ImageDraw.Draw(img)
+    d.rectangle([0, S(1250), S(W), S(1290)], fill=(70, 72, 84)); d.rectangle([0, S(1290), S(W), S(H)], fill=(110, 114, 128))
+    d.rectangle([0, S(1340), S(W), S(1380)], fill=(250, 140, 40))
+    till(d, 540, 1250, 1.6, 'idle' if t >= CHK2 - 0.45 else 'wait', t)
+    r = ease_out(clamp((t - RECEIPT) / 0.6))
+    d.rectangle([S(760), S(1100 - 260 * r), S(860), S(1100)], fill=(250, 250, 246), outline=(150, 150, 160), width=iw(3))
+    for k in range(int(6 * r)): line(d, [(775, 1090 - k * 40), (845, 1090 - k * 40)], (170, 170, 180), 4)
+    b = ease_in(clamp((t - RECEIPT - 0.45) / 0.6))
+    bx = lerp(250, -260, b)
+    d.rounded_rectangle([S(bx - 150), S(1000), S(bx + 150), S(1260)], radius=S(10), fill=(250, 140, 40), outline=(120, 60, 10), width=iw(5))
+    d.text((S(bx), S(1130)), 'החנות', font=font(S(54), 900), fill=WHITE, anchor='mm')
     return img
 
 def scene(t, i):
     name = shot(t)[0]
     if name == 'close': img = scene_close(t, i)
+    elif name == 'tillc': img = scene_tillc(t, i)
     elif name == 'till': img = scene_till(t, i)
     elif name == 'counter': img = scene_counter(t, i)
     else: img = scene_wide(t, i)
@@ -465,7 +489,9 @@ def camera(t):
     if name == 'close':
         z, cx, cy = 1.0 + 0.03 * t, 540, 1120
         if t < 0.3: z = 1.22 - 0.2 * ease_out(t / 0.3)
-    elif name == 'wide': z, cx, cy = 1.06 + 0.02 * pu, 560, 1200
+    elif name == 'wide':
+        z, cx, cy = 1.06 + 0.02 * pu, 560, 1200
+        if PUNCH <= t < L[2]: z, cx, cy = 1.32 + 0.02 * (t - PUNCH), 520, 1320
     elif name == 'till': z, cx, cy = (1.0 + 0.03 * pu, 540, 1000) if a == L[3] else (1.06, 520, 1060)
     elif name == 'counter': z, cx, cy = 1.0 + 0.03 * pu, 540, 1200
     elif name == 'rewind': z, cx, cy = 1.10, 560 + 30 * math.sin(t * 90), 1150
@@ -498,7 +524,7 @@ def draw_frame(i):
     if BREAK <= t < BREAK + 0.5 and int(t * 10) % 2 == 0:
         frame.alpha_composite(Image.new('RGBA', frame.size, (200, 0, 0, 40)))
     if RW[0] <= t < RW[1]: B.rewind_overlay(frame, t)
-    for s_ in (L[3], L[5], BWIDE, TAG):
+    for s_ in (PUNCH, L[2], RECEIPT, CHK2, L[3], CARD, BWIDE, TAG):
         if s_ <= t < s_ + 0.06: frame.alpha_composite(Image.new('RGBA', frame.size, (255, 255, 255, int(90 * (1 - (t - s_) / 0.06)))))
     if t >= DUR - 0.25:
         k_ = (t - (DUR - 0.25)) / 0.25
@@ -520,7 +546,7 @@ def draw_frame(i):
     for t0, t1, lines, li in SUB_TIMES:
         if t0 <= t < t1:
             col = {'sh': SHARIT_SUB, 'shoko': SHOKO_SUB}.get(SPEAKER[li], WHITE)
-            yy = {'close': 1830, 'counter': 1800, 'till': 1850, 'wide': 1640}.get(name, 1600)
+            yy = {'close': 1830, 'counter': 1880, 'till': 1850, 'tillc': 1640, 'wide': 1640}.get(name, 1600)
             m.paste_center(frame, B.sub_layer(lines, col), W / 2, yy)
     if t < COLD_END or (T0 <= t < L[2]):
         frame.alpha_composite(PILL_EP, (40, 60))
@@ -538,6 +564,7 @@ def build_audio(path):
     tt_ = lambda d_: np.arange(int(d_ * SR)) / SR
     for i0, s0 in OCC:
         y = np.load(os.path.join(VDIR, f'line{i0:03d}.npy')).astype(np.float64)
+        if i0 in TRIM: y = y[int(TRIM[i0] * SR):]
         add(voice, y, s0, 0.95)
     def whoosh(t0, g=0.06, wl=0.16): add(sfx, m.bandpass(nz(wl), 600, 5000) * np.sin(np.pi * tt_(wl) / wl) ** 2, t0 - 0.08, g)
     def thud(g=0.9):
@@ -554,7 +581,8 @@ def build_audio(path):
     fr_ = 300 + 1600 * (tr / rl) + 260 * np.sign(np.sin(2 * np.pi * 11 * tr))
     add(sfx, m.bandpass(np.sign(np.sin(2 * np.pi * np.cumsum(fr_) / SR)) * 0.6 + 0.4 * nz(rl), 400, 6000) * np.sin(np.pi * tr / rl), RW[0], 0.16)
     add(sfx, m.bandpass(nz(DUR), 200, 1500) * 0.4, 0.0, 0.015)                         # store room tone
-    for t_ in (L[3], L[5], BWIDE, TAG): whoosh(t_ + 0.05, 0.07, 0.22)
+    for t_ in (PUNCH, RECEIPT, L[3], CARD, BWIDE, TAG): whoosh(t_ + 0.05, 0.07, 0.22)
+    for k in range(6): add(sfx, m.bandpass(nz(0.04), 2000, 6000), RECEIPT + 0.05 + k * 0.09, 0.08)   # the receipt printer
     for k, f in enumerate((880.0, 660.0)): add(sfx, m.tone(f, 0.4, harm=((1, 1),), decay=5), CHK2 - 0.1 + k * 0.16, 0.12)  # "next in line" ding
     add(sfx, m.tone(1760.0, 0.12, harm=((1, 1),), decay=3), CHK3 - 0.06, 0.16)          # the scanner beep
     check(CHK1, 0.15); check(CHK2, 0.16); add(sfx, thud(0.3), CHK3 - 0.05); check(CHK3, 0.2, True)
