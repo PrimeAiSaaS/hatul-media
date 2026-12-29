@@ -43,6 +43,7 @@ GOLD = (255, 196, 40); GREEN = (40, 170, 80); RED = (214, 44, 52)
 POST_RED = (178, 40, 44); PARCEL = (196, 148, 92); PARCEL_D = (120, 84, 44); TAPE = (232, 204, 140)
 SHARIT_SUB = (255, 182, 210); SHOKO_SUB = (190, 230, 120)
 QUEUE = int(os.environ.get('QUEUE', '418'))
+SWIPE_OUT = os.environ.get('SWIPE_OUT', '1') == '1'
 OUTNAME = os.environ.get('OUTNAME', 'ep61_rishayon')
 GINGER, SHOKO = B.GINGER, B.SHOKO
 paw = B.paw
@@ -466,7 +467,7 @@ def draw_frame(i):
     if RW[0] <= t < RW[1]: B.rewind_overlay(frame, t)
     for s_ in (L[2], L[4], L[5], BACK, TAG):
         if s_ <= t < s_ + 0.06: frame.alpha_composite(Image.new('RGBA', frame.size, (255, 255, 255, int(90 * (1 - (t - s_) / 0.06)))))
-    if t >= DUR - 0.25:
+    if SWIPE_OUT and t >= DUR - 0.25:   # 29.12: Gabi saw the black bar on the right in the last 0.2 s; v3 renders with SWIPE_OUT=0
         k_ = (t - (DUR - 0.25)) / 0.25
         moved = Image.new('RGBA', frame.size, (0, 0, 0, 255)); moved.paste(frame, (-int(700 * k_ * k_), 0))
         frame = moved.filter(ImageFilter.BoxBlur(int(2 + 26 * k_)))
